@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28",
+ "generated_at": "2026-11-29",
  "user": "alebgl77",
  "repo": "alebgl77/awesome-ai-architect",
  "title": "Awesome AI Architect",
@@ -156,9 +156,9 @@
    "homepage": "https://rea.tools",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 481770,
-   "forks": 116963,
-   "open_issues": 1090,
+   "stars": 482875,
+   "forks": 117174,
+   "open_issues": 1122,
    "topics": [
     "agent-skills",
     "ai",
@@ -182,7 +182,7 @@
     "typescript"
    ],
    "created_at": "2026-04-14T00:51:32Z",
-   "pushed_at": "2026-11-28T14:07:31Z",
+   "pushed_at": "2026-11-29T03:05:33Z",
    "starred_at": "2026-11-27T12:41:50Z",
    "archived": false,
    "fork": false,
@@ -229,9 +229,9 @@
    "homepage": "https://aihero.dev/skills",
    "language": "Shell",
    "license": "MIT",
-   "stars": 334570,
-   "forks": 28153,
-   "open_issues": 259,
+   "stars": 335261,
+   "forks": 28229,
+   "open_issues": 261,
    "topics": [],
    "created_at": "2026-02-03T11:15:53Z",
    "pushed_at": "2026-11-27T17:07:54Z",
@@ -259,7 +259,7 @@
    "key_topics": [],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 28411,
+   "stars_delta": 28276,
    "delta_days": 30
   },
   {
@@ -271,8 +271,8 @@
    "homepage": "",
    "language": "Shell",
    "license": "MIT",
-   "stars": 328757,
-   "forks": 29226,
+   "stars": 329543,
+   "forks": 29344,
    "open_issues": 377,
    "topics": [
     "ai",
@@ -316,7 +316,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 20873,
+   "stars_delta": 20475,
    "delta_days": 30
   },
   {
@@ -328,9 +328,9 @@
    "homepage": "https://ecc.tools",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 312187,
-   "forks": 45870,
-   "open_issues": 244,
+   "stars": 312768,
+   "forks": 45933,
+   "open_issues": 246,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -376,7 +376,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 20004,
+   "stars_delta": 19743,
    "delta_days": 30
   },
   {
@@ -388,8 +388,8 @@
    "homepage": "https://deepseek.com/harness",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 288286,
-   "forks": 36017,
+   "stars": 288664,
+   "forks": 36080,
    "open_issues": 0,
    "topics": [
     "ai-agents",
@@ -428,7 +428,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 22834,
+   "stars_delta": 22257,
    "delta_days": 30
   },
   {
@@ -440,9 +440,9 @@
    "homepage": "https://hermes-agent.nousresearch.com",
    "language": "Python",
    "license": "MIT",
-   "stars": 266681,
-   "forks": 60549,
-   "open_issues": 54982,
+   "stars": 266919,
+   "forks": 60641,
+   "open_issues": 54528,
    "topics": [
     "ai",
     "ai-agent",
@@ -459,7 +459,7 @@
     "openai"
    ],
    "created_at": "2025-07-22T22:22:28Z",
-   "pushed_at": "2026-11-28T14:02:41Z",
+   "pushed_at": "2026-11-29T13:54:00Z",
    "starred_at": "2026-11-27T12:45:37Z",
    "archived": false,
    "fork": false,
@@ -505,9 +505,9 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 198823,
-   "forks": 15108,
-   "open_issues": 842,
+   "stars": 198944,
+   "forks": 15124,
+   "open_issues": 845,
    "topics": [
     "autogen",
     "autogen-extension",
@@ -561,8 +561,8 @@
    "homepage": "",
    "language": "Shell",
    "license": "MIT",
-   "stars": 170805,
-   "forks": 27784,
+   "stars": 171443,
+   "forks": 27895,
    "open_issues": 301,
    "topics": [],
    "created_at": "2025-10-13T12:12:29Z",
@@ -603,9 +603,9 @@
    "homepage": "graphify.com",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 154451,
-   "forks": 14861,
-   "open_issues": 1771,
+   "stars": 154828,
+   "forks": 14898,
+   "open_issues": 1766,
    "topics": [
     "ai-agents",
     "antigravity",
@@ -629,7 +629,7 @@
     "tree-sitter"
    ],
    "created_at": "2026-04-03T15:49:07Z",
-   "pushed_at": "2026-11-28T04:04:49Z",
+   "pushed_at": "2026-11-28T20:36:44Z",
    "starred_at": "2026-08-26T06:58:13Z",
    "archived": false,
    "fork": false,
@@ -663,7 +663,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 16229,
+   "stars_delta": 15744,
    "delta_days": 30
   },
   {
@@ -675,9 +675,9 @@
    "homepage": "https://github.github.com/spec-kit/",
    "language": "Python",
    "license": "MIT",
-   "stars": 152549,
-   "forks": 13696,
-   "open_issues": 258,
+   "stars": 152835,
+   "forks": 13724,
+   "open_issues": 263,
    "topics": [
     "ai",
     "copilot",
@@ -719,7 +719,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 8745,
+   "stars_delta": 8816,
    "delta_days": 30
   },
   {
@@ -731,8 +731,8 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 146109,
-   "forks": 23560,
+   "stars": 146446,
+   "forks": 23617,
    "open_issues": 96,
    "topics": [
     "ai-video-generator",
@@ -751,7 +751,7 @@
     "youtube-shorts"
    ],
    "created_at": "2024-03-11T02:57:34Z",
-   "pushed_at": "2026-11-28T00:04:34Z",
+   "pushed_at": "2026-11-29T00:04:00Z",
    "starred_at": "2026-11-27T12:46:23Z",
    "archived": false,
    "fork": false,
@@ -798,9 +798,9 @@
    "homepage": "https://www.theunwindai.com",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 146007,
-   "forks": 21511,
-   "open_issues": 16,
+   "stars": 146115,
+   "forks": 21532,
+   "open_issues": 22,
    "topics": [
     "agents",
     "llms",
@@ -808,7 +808,7 @@
     "rag"
    ],
    "created_at": "2024-04-29T05:30:25Z",
-   "pushed_at": "2026-11-28T09:26:47Z",
+   "pushed_at": "2026-11-29T04:09:28Z",
    "starred_at": "2026-10-12T06:47:58Z",
    "archived": false,
    "fork": false,
@@ -842,7 +842,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 2621,
+   "stars_delta": 2640,
    "delta_days": 30
   },
   {
@@ -854,12 +854,12 @@
    "homepage": "",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 142852,
-   "forks": 21074,
-   "open_issues": 40,
+   "stars": 142981,
+   "forks": 21090,
+   "open_issues": 36,
    "topics": [],
    "created_at": "2026-03-11T21:22:45Z",
-   "pushed_at": "2026-11-28T14:06:37Z",
+   "pushed_at": "2026-11-29T13:56:26Z",
    "starred_at": "2026-04-02T12:13:58Z",
    "archived": false,
    "fork": false,
@@ -884,7 +884,7 @@
    "key_topics": [],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 4730,
+   "stars_delta": 4749,
    "delta_days": 30
   },
   {
@@ -896,14 +896,14 @@
    "homepage": "https://llama.app",
    "language": "C++",
    "license": "MIT",
-   "stars": 136472,
-   "forks": 26195,
-   "open_issues": 2663,
+   "stars": 136591,
+   "forks": 26249,
+   "open_issues": 2700,
    "topics": [
     "ggml"
    ],
    "created_at": "2023-03-10T18:58:00Z",
-   "pushed_at": "2026-11-28T14:04:05Z",
+   "pushed_at": "2026-11-29T13:09:22Z",
    "starred_at": "2026-08-26T12:11:12Z",
    "archived": false,
    "fork": false,
@@ -930,7 +930,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 3749,
+   "stars_delta": 3767,
    "delta_days": 30
   },
   {
@@ -942,9 +942,9 @@
    "homepage": "https://tasteskill.dev",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 122517,
-   "forks": 8260,
-   "open_issues": 32,
+   "stars": 122863,
+   "forks": 8290,
+   "open_issues": 38,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -993,7 +993,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 17484,
+   "stars_delta": 16924,
    "delta_days": 30
   },
   {
@@ -1005,9 +1005,9 @@
    "homepage": "https://browser-use.com",
    "language": "Python",
    "license": "MIT",
-   "stars": 122266,
-   "forks": 13686,
-   "open_issues": 598,
+   "stars": 122334,
+   "forks": 13692,
+   "open_issues": 596,
    "topics": [
     "ai-agents",
     "ai-tools",
@@ -1075,9 +1075,9 @@
    "homepage": "https://skills.addy.ie",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 120892,
-   "forks": 12575,
-   "open_issues": 119,
+   "stars": 121198,
+   "forks": 12605,
+   "open_issues": 120,
    "topics": [
     "agent-skills",
     "antigravity",
@@ -1120,7 +1120,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 9300,
+   "stars_delta": 9338,
    "delta_days": 30
   },
   {
@@ -1132,9 +1132,9 @@
    "homepage": "https://claude-mem.ai",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 120324,
-   "forks": 10470,
-   "open_issues": 121,
+   "stars": 120560,
+   "forks": 10489,
+   "open_issues": 132,
    "topics": [
     "ai",
     "ai-agents",
@@ -1158,7 +1158,7 @@
     "supermemory"
    ],
    "created_at": "2025-08-31T20:50:03Z",
-   "pushed_at": "2026-11-28T13:49:25Z",
+   "pushed_at": "2026-11-29T11:37:06Z",
    "starred_at": "2026-05-28T07:36:40Z",
    "archived": false,
    "fork": false,
@@ -1192,7 +1192,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 16138,
+   "stars_delta": 15269,
    "delta_days": 30
   },
   {
@@ -1204,9 +1204,9 @@
    "homepage": "https://voicestudio.sh",
    "language": "Python",
    "license": "AGPL-3.0",
-   "stars": 119623,
-   "forks": 13360,
-   "open_issues": 2,
+   "stars": 120126,
+   "forks": 13403,
+   "open_issues": 19,
    "topics": [
     "ai",
     "audiobook",
@@ -1229,7 +1229,7 @@
     "workflow"
    ],
    "created_at": "2026-04-09T21:40:26Z",
-   "pushed_at": "2026-11-28T13:28:51Z",
+   "pushed_at": "2026-11-29T06:30:22Z",
    "starred_at": "2026-11-27T12:43:09Z",
    "archived": false,
    "fork": false,
@@ -1275,9 +1275,9 @@
    "homepage": "https://impeccable.style",
    "language": "Rust",
    "license": "Apache-2.0",
-   "stars": 118337,
-   "forks": 7083,
-   "open_issues": 78,
+   "stars": 118797,
+   "forks": 7116,
+   "open_issues": 81,
    "topics": [
     "agent-skills",
     "ai",
@@ -1286,7 +1286,7 @@
     "slop"
    ],
    "created_at": "2025-11-16T01:52:04Z",
-   "pushed_at": "2026-11-28T03:53:52Z",
+   "pushed_at": "2026-11-29T01:13:39Z",
    "starred_at": "2026-11-27T12:47:12Z",
    "archived": false,
    "fork": false,
@@ -1333,9 +1333,9 @@
    "homepage": "https://paperclip.ing",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 117735,
-   "forks": 19603,
-   "open_issues": 6827,
+   "stars": 118087,
+   "forks": 19660,
+   "open_issues": 6858,
    "topics": [
     "acpx",
     "agent-orchestration",
@@ -1359,7 +1359,7 @@
     "workflow-automation"
    ],
    "created_at": "2026-03-02T15:01:51Z",
-   "pushed_at": "2026-11-28T14:07:14Z",
+   "pushed_at": "2026-11-29T07:27:28Z",
    "starred_at": "2026-10-09T07:51:54Z",
    "archived": false,
    "fork": false,
@@ -1394,7 +1394,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 9285,
+   "stars_delta": 9260,
    "delta_days": 30
   },
   {
@@ -1406,9 +1406,9 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 115529,
-   "forks": 10398,
-   "open_issues": 164,
+   "stars": 115799,
+   "forks": 10428,
+   "open_issues": 170,
    "topics": [
     "agent-infrastructure",
     "ai-agent",
@@ -1464,7 +1464,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 9569,
+   "stars_delta": 9224,
    "delta_days": 30
   },
   {
@@ -1476,9 +1476,9 @@
    "homepage": "https://open-design.ai",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 109962,
-   "forks": 12399,
-   "open_issues": 1494,
+   "stars": 110138,
+   "forks": 12429,
+   "open_issues": 1489,
    "topics": [
     "agent-skills",
     "ai-design",
@@ -1502,7 +1502,7 @@
     "vibe-coding"
    ],
    "created_at": "2026-04-28T04:25:20Z",
-   "pushed_at": "2026-11-28T01:09:29Z",
+   "pushed_at": "2026-11-29T10:04:18Z",
    "starred_at": "2026-05-03T23:25:09Z",
    "archived": false,
    "fork": false,
@@ -1535,7 +1535,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 5182,
+   "stars_delta": 5162,
    "delta_days": 30
   },
   {
@@ -1547,9 +1547,9 @@
    "homepage": "https://scrapling.readthedocs.io/en/latest/",
    "language": "Python",
    "license": "BSD-3-Clause",
-   "stars": 106686,
-   "forks": 11202,
-   "open_issues": 30,
+   "stars": 106979,
+   "forks": 11247,
+   "open_issues": 26,
    "topics": [
     "ai",
     "ai-scraping",
@@ -1573,7 +1573,7 @@
     "xpath"
    ],
    "created_at": "2024-10-13T20:29:53Z",
-   "pushed_at": "2026-11-28T00:24:39Z",
+   "pushed_at": "2026-11-29T12:38:06Z",
    "starred_at": "2026-04-12T19:13:28Z",
    "archived": false,
    "fork": false,
@@ -1607,7 +1607,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 16416,
+   "stars_delta": 16595,
    "delta_days": 30
   },
   {
@@ -1619,9 +1619,9 @@
    "homepage": "https://archify.si",
    "language": "JavaScript",
    "license": "Apache-2.0",
-   "stars": 101156,
-   "forks": 6930,
-   "open_issues": 360,
+   "stars": 101358,
+   "forks": 6942,
+   "open_issues": 361,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -1645,7 +1645,7 @@
     "visualization"
    ],
    "created_at": "2026-04-15T05:27:37Z",
-   "pushed_at": "2026-11-28T03:28:44Z",
+   "pushed_at": "2026-11-29T14:06:08Z",
    "starred_at": "2026-11-27T12:44:14Z",
    "archived": false,
    "fork": false,
@@ -1688,12 +1688,12 @@
    "homepage": "https://odysseus-dev.github.io/odysseus",
    "language": "Python",
    "license": "AGPL-3.0",
-   "stars": 96023,
-   "forks": 2054,
+   "stars": 96064,
+   "forks": 2060,
    "open_issues": 1633,
    "topics": [],
    "created_at": "2026-05-31T14:05:51Z",
-   "pushed_at": "2026-11-27T10:49:00Z",
+   "pushed_at": "2026-11-29T10:37:30Z",
    "starred_at": "2026-06-04T08:04:10Z",
    "archived": false,
    "fork": false,
@@ -1718,7 +1718,7 @@
    "key_topics": [],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 1361,
+   "stars_delta": 1325,
    "delta_days": 30
   },
   {
@@ -1730,9 +1730,9 @@
    "homepage": "https://hyperframes.studio",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 91831,
-   "forks": 8564,
-   "open_issues": 329,
+   "stars": 92416,
+   "forks": 8630,
+   "open_issues": 330,
    "topics": [
     "agent-skills",
     "ai",
@@ -1756,7 +1756,7 @@
     "video-generation"
    ],
    "created_at": "2026-03-10T01:51:06Z",
-   "pushed_at": "2026-11-28T14:09:35Z",
+   "pushed_at": "2026-11-29T14:12:50Z",
    "starred_at": "2026-10-21T18:09:07Z",
    "archived": false,
    "fork": false,
@@ -1791,7 +1791,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 16698,
+   "stars_delta": 16666,
    "delta_days": 30
   },
   {
@@ -1803,8 +1803,8 @@
    "homepage": "https://mirofish.ai",
    "language": "Python",
    "license": "AGPL-3.0",
-   "stars": 86963,
-   "forks": 13179,
+   "stars": 87063,
+   "forks": 13192,
    "open_issues": 254,
    "topics": [
     "agent-memory",
@@ -1866,9 +1866,9 @@
    "homepage": "https://deerflow.tech",
    "language": "Python",
    "license": "MIT",
-   "stars": 85898,
-   "forks": 12134,
-   "open_issues": 981,
+   "stars": 85943,
+   "forks": 12138,
+   "open_issues": 983,
    "topics": [
     "agent",
     "agentic",
@@ -1890,7 +1890,7 @@
     "typescript"
    ],
    "created_at": "2025-05-07T02:50:19Z",
-   "pushed_at": "2026-11-28T08:40:52Z",
+   "pushed_at": "2026-11-29T14:08:25Z",
    "starred_at": "2026-03-23T09:45:18Z",
    "archived": false,
    "fork": false,
@@ -1921,7 +1921,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 1264,
+   "stars_delta": 1228,
    "delta_days": 30
   },
   {
@@ -1933,9 +1933,9 @@
    "homepage": "https://www.openmontage.video/",
    "language": "Python",
    "license": "AGPL-3.0",
-   "stars": 83986,
-   "forks": 11455,
-   "open_issues": 360,
+   "stars": 84213,
+   "forks": 11494,
+   "open_issues": 363,
    "topics": [
     "agent",
     "agentic-ai",
@@ -2004,9 +2004,9 @@
    "homepage": "https://cognitum.one/ruPro",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 82582,
-   "forks": 9726,
-   "open_issues": 584,
+   "stars": 82643,
+   "forks": 9734,
+   "open_issues": 573,
    "topics": [
     "agent-memory",
     "agent-orchestration",
@@ -2030,7 +2030,7 @@
     "vector-search"
    ],
    "created_at": "2025-06-02T21:24:20Z",
-   "pushed_at": "2026-11-28T07:32:51Z",
+   "pushed_at": "2026-11-29T07:31:16Z",
    "starred_at": "2026-03-28T22:20:41Z",
    "archived": false,
    "fork": false,
@@ -2065,7 +2065,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 2526,
+   "stars_delta": 2419,
    "delta_days": 30
   },
   {
@@ -2077,9 +2077,9 @@
    "homepage": "https://docs.headroomlabs.ai/docs",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 81046,
-   "forks": 6368,
-   "open_issues": 342,
+   "stars": 81119,
+   "forks": 6375,
+   "open_issues": 350,
    "topics": [
     "agent",
     "ai",
@@ -2103,7 +2103,7 @@
     "typescript"
    ],
    "created_at": "2026-01-07T19:58:51Z",
-   "pushed_at": "2026-11-27T18:14:41Z",
+   "pushed_at": "2026-11-29T05:21:52Z",
    "starred_at": "2026-11-27T12:46:10Z",
    "archived": false,
    "fork": false,
@@ -2152,9 +2152,9 @@
    "homepage": "",
    "language": "Python",
    "license": "",
-   "stars": 80497,
-   "forks": 9944,
-   "open_issues": 1939,
+   "stars": 80563,
+   "forks": 9960,
+   "open_issues": 1943,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -2210,7 +2210,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 2261,
+   "stars_delta": 2242,
    "delta_days": 30
   },
   {
@@ -2222,9 +2222,9 @@
    "homepage": "https://unsloth.ai/docs",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 80411,
-   "forks": 7506,
-   "open_issues": 621,
+   "stars": 80482,
+   "forks": 7514,
+   "open_issues": 612,
    "topics": [
     "agent",
     "ai",
@@ -2248,7 +2248,7 @@
     "unsloth"
    ],
    "created_at": "2023-11-29T16:50:09Z",
-   "pushed_at": "2026-11-28T14:10:04Z",
+   "pushed_at": "2026-11-29T14:07:44Z",
    "starred_at": "2026-11-27T12:44:49Z",
    "archived": false,
    "fork": false,
@@ -2295,9 +2295,9 @@
    "homepage": "",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 79459,
-   "forks": 5391,
-   "open_issues": 144,
+   "stars": 79873,
+   "forks": 5434,
+   "open_issues": 145,
    "topics": [],
    "created_at": "2026-06-18T14:08:44Z",
    "pushed_at": "2026-09-14T19:29:02Z",
@@ -2341,9 +2341,9 @@
    "homepage": "https://grafana.com",
    "language": "Go",
    "license": "AGPL-3.0",
-   "stars": 78226,
-   "forks": 15043,
-   "open_issues": 3272,
+   "stars": 78317,
+   "forks": 15048,
+   "open_issues": 3265,
    "topics": [
     "alerting",
     "analytics",
@@ -2362,7 +2362,7 @@
     "prometheus"
    ],
    "created_at": "2013-12-11T15:59:56Z",
-   "pushed_at": "2026-11-28T13:57:05Z",
+   "pushed_at": "2026-11-29T13:11:42Z",
    "starred_at": "2026-03-30T13:37:13Z",
    "archived": false,
    "fork": false,
@@ -2395,7 +2395,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 645,
+   "stars_delta": 734,
    "delta_days": 30
   },
   {
@@ -2407,9 +2407,9 @@
    "homepage": "https://strix.ai",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 78100,
-   "forks": 8947,
-   "open_issues": 660,
+   "stars": 78225,
+   "forks": 8975,
+   "open_issues": 661,
    "topics": [
     "agents",
     "ai-hacking",
@@ -2478,9 +2478,9 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 76641,
-   "forks": 6829,
-   "open_issues": 14,
+   "stars": 77197,
+   "forks": 6924,
+   "open_issues": 9,
    "topics": [
     "agent-skills",
     "artificial-intelligence",
@@ -2504,7 +2504,7 @@
     "youtube"
    ],
    "created_at": "2026-01-23T20:37:37Z",
-   "pushed_at": "2026-11-28T07:31:47Z",
+   "pushed_at": "2026-11-29T06:28:26Z",
    "starred_at": "2026-11-27T12:46:12Z",
    "archived": false,
    "fork": false,
@@ -2550,9 +2550,9 @@
    "homepage": "https://skills.sh/blader/humanizer",
    "language": "Python",
    "license": "MIT",
-   "stars": 74530,
-   "forks": 5860,
-   "open_issues": 10,
+   "stars": 74871,
+   "forks": 5889,
+   "open_issues": 11,
    "topics": [
     "agent-skills",
     "ai-humanizer",
@@ -2602,7 +2602,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 12378,
+   "stars_delta": 12318,
    "delta_days": 30
   },
   {
@@ -2614,9 +2614,9 @@
    "homepage": "",
    "language": "Python",
    "license": "",
-   "stars": 73777,
-   "forks": 11479,
-   "open_issues": 446,
+   "stars": 74027,
+   "forks": 11507,
+   "open_issues": 450,
    "topics": [],
    "created_at": "2026-01-28T19:02:30Z",
    "pushed_at": "2026-11-27T19:39:20Z",
@@ -2656,9 +2656,9 @@
    "homepage": "",
    "language": "Python",
    "license": "CC0-1.0",
-   "stars": 73248,
-   "forks": 11936,
-   "open_issues": 27,
+   "stars": 73577,
+   "forks": 12053,
+   "open_issues": 28,
    "topics": [
     "ai",
     "ai-agents",
@@ -2682,7 +2682,7 @@
     "system-prompts"
    ],
    "created_at": "2025-05-03T02:43:56Z",
-   "pushed_at": "2026-11-26T12:52:24Z",
+   "pushed_at": "2026-11-29T01:44:55Z",
    "starred_at": "2026-11-27T12:48:25Z",
    "archived": false,
    "fork": false,
@@ -2728,9 +2728,9 @@
    "homepage": "https://linkedin.com/in/shanraisshan",
    "language": "HTML",
    "license": "MIT",
-   "stars": 69474,
+   "stars": 69501,
    "forks": 6889,
-   "open_issues": 37,
+   "open_issues": 38,
    "topics": [
     "agentic-ai",
     "agentic-coding",
@@ -2754,7 +2754,7 @@
     "vibe-coding"
    ],
    "created_at": "2025-10-31T14:15:28Z",
-   "pushed_at": "2026-11-28T06:34:38Z",
+   "pushed_at": "2026-11-29T06:33:59Z",
    "starred_at": "2026-09-30T06:56:47Z",
    "archived": false,
    "fork": false,
@@ -2788,7 +2788,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 1177,
+   "stars_delta": 1175,
    "delta_days": 30
   },
   {
@@ -2800,9 +2800,9 @@
    "homepage": "https://docs.litellm.ai/docs/",
    "language": "Python",
    "license": "",
-   "stars": 64065,
-   "forks": 13641,
-   "open_issues": 5624,
+   "stars": 64113,
+   "forks": 13661,
+   "open_issues": 5625,
    "topics": [
     "ai-gateway",
     "anthropic",
@@ -2822,7 +2822,7 @@
     "vertex-ai"
    ],
    "created_at": "2023-07-27T00:09:52Z",
-   "pushed_at": "2026-11-28T14:04:30Z",
+   "pushed_at": "2026-11-29T14:05:14Z",
    "starred_at": "2026-03-31T12:09:09Z",
    "archived": false,
    "fork": false,
@@ -2857,7 +2857,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 1769,
+   "stars_delta": 1747,
    "delta_days": 30
   },
   {
@@ -2869,9 +2869,9 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 62823,
-   "forks": 3694,
-   "open_issues": 94,
+   "stars": 62974,
+   "forks": 3704,
+   "open_issues": 90,
    "topics": [
     "adhd",
     "claude-",
@@ -2881,7 +2881,7 @@
     "productivity"
    ],
    "created_at": "2026-05-13T20:42:06Z",
-   "pushed_at": "2026-11-25T18:36:20Z",
+   "pushed_at": "2026-11-29T01:51:57Z",
    "starred_at": "2026-11-27T12:44:19Z",
    "archived": false,
    "fork": false,
@@ -2926,8 +2926,8 @@
    "homepage": "https://www.usehallmark.com/",
    "language": "CSS",
    "license": "MIT",
-   "stars": 62328,
-   "forks": 3435,
+   "stars": 62749,
+   "forks": 3471,
    "open_issues": 58,
    "topics": [],
    "created_at": "2026-04-27T20:47:10Z",
@@ -2968,9 +2968,9 @@
    "homepage": "https://microsoft.github.io/autogen/",
    "language": "Python",
    "license": "CC-BY-4.0",
-   "stars": 61968,
+   "stars": 61967,
    "forks": 9429,
-   "open_issues": 1180,
+   "open_issues": 1179,
    "topics": [
     "agentic",
     "agentic-agi",
@@ -3015,7 +3015,7 @@
    ],
    "classified_by": "rules",
    "health": "archived",
-   "stars_delta": 349,
+   "stars_delta": 337,
    "delta_days": 30
   },
   {
@@ -3027,9 +3027,9 @@
    "homepage": "https://voicebox.sh",
    "language": "Python",
    "license": "MIT",
-   "stars": 61434,
-   "forks": 7760,
-   "open_issues": 515,
+   "stars": 61491,
+   "forks": 7773,
+   "open_issues": 519,
    "topics": [
     "ai",
     "cuda",
@@ -3088,9 +3088,9 @@
    "homepage": "https://crewai.com",
    "language": "Python",
    "license": "MIT",
-   "stars": 61335,
-   "forks": 9315,
-   "open_issues": 1353,
+   "stars": 61356,
+   "forks": 9327,
+   "open_issues": 1359,
    "topics": [
     "agents",
     "ai",
@@ -3099,7 +3099,7 @@
     "llms"
    ],
    "created_at": "2023-10-27T03:26:59Z",
-   "pushed_at": "2026-11-28T13:19:10Z",
+   "pushed_at": "2026-11-29T11:37:11Z",
    "starred_at": "2026-03-28T22:35:25Z",
    "archived": false,
    "fork": false,
@@ -3130,7 +3130,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 1089,
+   "stars_delta": 1066,
    "delta_days": 30
   },
   {
@@ -3142,8 +3142,8 @@
    "homepage": "https://aiforui.dev/skills",
    "language": "Markdown",
    "license": "MIT",
-   "stars": 60753,
-   "forks": 3620,
+   "stars": 61098,
+   "forks": 3647,
    "open_issues": 4,
    "topics": [
     "agent-skills",
@@ -3197,9 +3197,9 @@
    "homepage": "https://developer.chrome.com/docs/devtools/agents",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 59680,
-   "forks": 4852,
-   "open_issues": 115,
+   "stars": 59782,
+   "forks": 4848,
+   "open_issues": 117,
    "topics": [
     "browser",
     "chrome",
@@ -3211,7 +3211,7 @@
     "puppeteer"
    ],
    "created_at": "2025-09-11T10:39:55Z",
-   "pushed_at": "2026-11-27T14:34:29Z",
+   "pushed_at": "2026-11-29T03:06:01Z",
    "starred_at": "2026-05-28T22:00:21Z",
    "archived": false,
    "fork": false,
@@ -3244,7 +3244,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 5277,
+   "stars_delta": 5302,
    "delta_days": 30
   },
   {
@@ -3256,9 +3256,9 @@
    "homepage": "",
    "language": "Python",
    "license": "",
-   "stars": 58972,
-   "forks": 5029,
-   "open_issues": 1320,
+   "stars": 59037,
+   "forks": 5033,
+   "open_issues": 1339,
    "topics": [
     "agent-skills",
     "agentic-code",
@@ -3281,7 +3281,7 @@
     "llm"
    ],
    "created_at": "2025-04-19T20:55:59Z",
-   "pushed_at": "2026-11-28T12:08:33Z",
+   "pushed_at": "2026-11-29T12:08:39Z",
    "starred_at": "2026-03-28T22:23:31Z",
    "archived": false,
    "fork": false,
@@ -3314,7 +3314,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 2164,
+   "stars_delta": 2140,
    "delta_days": 30
   },
   {
@@ -3326,12 +3326,12 @@
    "homepage": "https://multica.ai",
    "language": "Go",
    "license": "",
-   "stars": 58256,
-   "forks": 7667,
-   "open_issues": 2167,
+   "stars": 58342,
+   "forks": 7679,
+   "open_issues": 2186,
    "topics": [],
    "created_at": "2026-01-13T17:59:46Z",
-   "pushed_at": "2026-11-28T01:07:44Z",
+   "pushed_at": "2026-11-29T11:07:36Z",
    "starred_at": "2026-05-04T22:03:10Z",
    "archived": false,
    "fork": false,
@@ -3356,7 +3356,7 @@
    "key_topics": [],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 4036,
+   "stars_delta": 3987,
    "delta_days": 30
   },
   {
@@ -3368,8 +3368,8 @@
    "homepage": "https://microsoft.github.io/VibeVoice/",
    "language": "Python",
    "license": "MIT",
-   "stars": 57603,
-   "forks": 6505,
+   "stars": 57623,
+   "forks": 6504,
    "open_issues": 207,
    "topics": [],
    "created_at": "2025-08-25T13:24:01Z",
@@ -3410,9 +3410,9 @@
    "homepage": "https://open-codereview.ai",
    "language": "Go",
    "license": "Apache-2.0",
-   "stars": 57016,
-   "forks": 4713,
-   "open_issues": 369,
+   "stars": 57166,
+   "forks": 4729,
+   "open_issues": 370,
    "topics": [
     "agent",
     "agent-skills",
@@ -3465,8 +3465,8 @@
    "homepage": "",
    "language": "Jupyter Notebook",
    "license": "MIT",
-   "stars": 55367,
-   "forks": 6746,
+   "stars": 55409,
+   "forks": 6754,
    "open_issues": 397,
    "topics": [],
    "created_at": "2023-08-15T20:23:51Z",
@@ -3495,7 +3495,7 @@
    "key_topics": [],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 1465,
+   "stars_delta": 1458,
    "delta_days": 30
   },
   {
@@ -3507,9 +3507,9 @@
    "homepage": "",
    "language": "Shell",
    "license": "MIT",
-   "stars": 54498,
-   "forks": 3876,
-   "open_issues": 5,
+   "stars": 54863,
+   "forks": 3902,
+   "open_issues": 6,
    "topics": [
     "agents",
     "agentskills",
@@ -3578,12 +3578,12 @@
    "homepage": "https://justvugg.github.io/colibri",
    "language": "C",
    "license": "Apache-2.0",
-   "stars": 53823,
-   "forks": 6515,
-   "open_issues": 144,
+   "stars": 53957,
+   "forks": 6531,
+   "open_issues": 105,
    "topics": [],
    "created_at": "2026-07-01T12:27:49Z",
-   "pushed_at": "2026-11-28T13:07:32Z",
+   "pushed_at": "2026-11-29T13:41:04Z",
    "starred_at": "2026-11-27T12:44:03Z",
    "archived": false,
    "fork": false,
@@ -3622,9 +3622,9 @@
    "homepage": "https://herdr.dev",
    "language": "Rust",
    "license": "Apache-2.0",
-   "stars": 53370,
-   "forks": 4300,
-   "open_issues": 564,
+   "stars": 53473,
+   "forks": 4314,
+   "open_issues": 571,
    "topics": [
     "agent",
     "agent-orchestration",
@@ -3679,7 +3679,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 6886,
+   "stars_delta": 6699,
    "delta_days": 30
   },
   {
@@ -3691,8 +3691,8 @@
    "homepage": "https://keygraph.io/",
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "stars": 52394,
-   "forks": 6155,
+   "stars": 52437,
+   "forks": 6167,
    "open_issues": 27,
    "topics": [
     "ai-penetration-testing",
@@ -3751,7 +3751,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 2112,
+   "stars_delta": 1938,
    "delta_days": 30
   },
   {
@@ -3763,9 +3763,9 @@
    "homepage": "https://cal.diy",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 50455,
-   "forks": 15786,
-   "open_issues": 1680,
+   "stars": 50477,
+   "forks": 15800,
+   "open_issues": 1685,
    "topics": [
     "next-auth",
     "nextjs",
@@ -3823,9 +3823,9 @@
    "homepage": "https://nanobot.wiki",
    "language": "Python",
    "license": "MIT",
-   "stars": 50410,
-   "forks": 8782,
-   "open_issues": 863,
+   "stars": 50432,
+   "forks": 8779,
+   "open_issues": 870,
    "topics": [
     "agent-framework",
     "ai-agent",
@@ -3849,7 +3849,7 @@
     "workflow-automation"
    ],
    "created_at": "2026-02-01T07:16:15Z",
-   "pushed_at": "2026-11-28T13:02:15Z",
+   "pushed_at": "2026-11-29T14:09:33Z",
    "starred_at": "2026-03-28T22:24:55Z",
    "archived": false,
    "fork": false,
@@ -3884,7 +3884,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 795,
+   "stars_delta": 760,
    "delta_days": 30
   },
   {
@@ -3896,9 +3896,9 @@
    "homepage": "http://docs.paperless-ngx.com/",
    "language": "Python",
    "license": "GPL-3.0",
-   "stars": 48735,
-   "forks": 3453,
-   "open_issues": 9,
+   "stars": 48773,
+   "forks": 3455,
+   "open_issues": 7,
    "topics": [
     "ai",
     "angular",
@@ -3914,7 +3914,7 @@
     "pdf"
    ],
    "created_at": "2022-02-12T21:56:52Z",
-   "pushed_at": "2026-11-28T12:17:23Z",
+   "pushed_at": "2026-11-29T12:17:15Z",
    "starred_at": "2026-10-06T14:03:25Z",
    "archived": false,
    "fork": false,
@@ -3948,7 +3948,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 1461,
+   "stars_delta": 1421,
    "delta_days": 30
   },
   {
@@ -3960,9 +3960,9 @@
    "homepage": "https://librechat.ai/",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 47609,
-   "forks": 9823,
-   "open_issues": 1179,
+   "stars": 47637,
+   "forks": 9833,
+   "open_issues": 1095,
    "topics": [
     "ai",
     "anthropic",
@@ -3986,7 +3986,7 @@
     "webui"
    ],
    "created_at": "2023-02-12T01:06:52Z",
-   "pushed_at": "2026-11-28T14:01:39Z",
+   "pushed_at": "2026-11-29T13:54:23Z",
    "starred_at": "2026-02-12T10:40:07Z",
    "archived": false,
    "fork": false,
@@ -4021,7 +4021,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 1158,
+   "stars_delta": 1156,
    "delta_days": 30
   },
   {
@@ -4033,9 +4033,9 @@
    "homepage": "https://payloadcms.com",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 46039,
-   "forks": 4493,
-   "open_issues": 1774,
+   "stars": 46049,
+   "forks": 4498,
+   "open_issues": 1788,
    "topics": [
     "cms",
     "content-management",
@@ -4058,7 +4058,7 @@
     "typescript"
    ],
    "created_at": "2021-01-05T18:49:45Z",
-   "pushed_at": "2026-11-28T08:12:29Z",
+   "pushed_at": "2026-11-28T18:50:17Z",
    "starred_at": "2026-08-05T14:35:57Z",
    "archived": false,
    "fork": false,
@@ -4091,49 +4091,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 469,
-   "delta_days": 30
-  },
-  {
-   "full_name": "zhaoxuya520/reverse-skill",
-   "owner": "zhaoxuya520",
-   "name": "reverse-skill",
-   "url": "https://github.com/zhaoxuya520/reverse-skill",
-   "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
-   "homepage": "",
-   "language": "PowerShell",
-   "license": "MIT",
-   "stars": 45362,
-   "forks": 6789,
-   "open_issues": 67,
-   "topics": [],
-   "created_at": "2026-05-13T14:37:57Z",
-   "pushed_at": "2026-11-14T13:59:55Z",
-   "starred_at": "2026-09-20T19:22:15Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "coding",
-   "tags": [],
-   "score": 5,
-   "classification": {
-    "method": "rules",
-    "review_needed": false,
-    "reasons": [],
-    "score": 5,
-    "runner_up": "inference",
-    "runner_up_score": 2,
-    "margin": 3
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [],
-   "classified_by": "rules",
-   "health": "active",
-   "stars_delta": 1658,
+   "stars_delta": 471,
    "delta_days": 30
   },
   {
@@ -4145,12 +4103,12 @@
    "homepage": "",
    "language": "Rust",
    "license": "Apache-2.0",
-   "stars": 45035,
-   "forks": 8901,
-   "open_issues": 479,
+   "stars": 45489,
+   "forks": 8986,
+   "open_issues": 437,
    "topics": [],
    "created_at": "2026-10-31T14:50:00Z",
-   "pushed_at": "2026-11-28T06:35:33Z",
+   "pushed_at": "2026-11-29T13:19:06Z",
    "starred_at": "2026-11-27T12:40:10Z",
    "archived": false,
    "fork": false,
@@ -4181,6 +4139,48 @@
    "delta_days": null
   },
   {
+   "full_name": "zhaoxuya520/reverse-skill",
+   "owner": "zhaoxuya520",
+   "name": "reverse-skill",
+   "url": "https://github.com/zhaoxuya520/reverse-skill",
+   "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
+   "homepage": "",
+   "language": "PowerShell",
+   "license": "MIT",
+   "stars": 45432,
+   "forks": 6810,
+   "open_issues": 94,
+   "topics": [],
+   "created_at": "2026-05-13T14:37:57Z",
+   "pushed_at": "2026-11-14T13:59:55Z",
+   "starred_at": "2026-09-20T19:22:15Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "coding",
+   "tags": [],
+   "score": 5,
+   "classification": {
+    "method": "rules",
+    "review_needed": false,
+    "reasons": [],
+    "score": 5,
+    "runner_up": "inference",
+    "runner_up_score": 2,
+    "margin": 3
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [],
+   "classified_by": "rules",
+   "health": "active",
+   "stars_delta": 1654,
+   "delta_days": 30
+  },
+  {
    "full_name": "p-e-w/heretic",
    "owner": "p-e-w",
    "name": "heretic",
@@ -4189,8 +4189,8 @@
    "homepage": "https://heretic-project.org",
    "language": "Python",
    "license": "AGPL-3.0",
-   "stars": 43570,
-   "forks": 5555,
+   "stars": 43859,
+   "forks": 6017,
    "open_issues": 73,
    "topics": [
     "abliteration",
@@ -4245,9 +4245,9 @@
    "homepage": "https://voxcpm.com",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 43061,
-   "forks": 4919,
-   "open_issues": 181,
+   "stars": 43080,
+   "forks": 4921,
+   "open_issues": 182,
    "topics": [
     "audio",
     "deeplearning",
@@ -4310,9 +4310,9 @@
    "homepage": "https://sethhobson.com",
    "language": "Python",
    "license": "MIT",
-   "stars": 43001,
-   "forks": 4558,
-   "open_issues": 9,
+   "stars": 43044,
+   "forks": 4568,
+   "open_issues": 10,
    "topics": [
     "agent-skills",
     "agentic-ai",
@@ -4382,9 +4382,9 @@
    "homepage": "https://openviking.ai",
    "language": "Python",
    "license": "AGPL-3.0",
-   "stars": 42971,
-   "forks": 3586,
-   "open_issues": 1755,
+   "stars": 43005,
+   "forks": 3589,
+   "open_issues": 1769,
    "topics": [
     "agent-context",
     "agent-memory",
@@ -4399,7 +4399,7 @@
     "vector-database"
    ],
    "created_at": "2026-01-05T07:11:17Z",
-   "pushed_at": "2026-11-28T06:20:21Z",
+   "pushed_at": "2026-11-29T14:12:02Z",
    "starred_at": "2026-11-27T12:44:36Z",
    "archived": false,
    "fork": false,
@@ -4444,9 +4444,9 @@
    "homepage": "https://postiz.com",
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "stars": 42575,
-   "forks": 8156,
-   "open_issues": 203,
+   "stars": 42643,
+   "forks": 8181,
+   "open_issues": 206,
    "topics": [
     "agents",
     "ai-agents",
@@ -4464,7 +4464,7 @@
     "typescript"
    ],
    "created_at": "2023-07-08T17:24:22Z",
-   "pushed_at": "2026-11-27T11:01:45Z",
+   "pushed_at": "2026-11-29T09:17:29Z",
    "starred_at": "2026-11-27T12:44:55Z",
    "archived": false,
    "fork": false,
@@ -4512,9 +4512,9 @@
    "homepage": "https://skills.sh",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 41230,
-   "forks": 3660,
-   "open_issues": 803,
+   "stars": 41360,
+   "forks": 3680,
+   "open_issues": 817,
    "topics": [],
    "created_at": "2026-01-14T21:31:18Z",
    "pushed_at": "2026-11-27T05:06:11Z",
@@ -4554,9 +4554,9 @@
    "homepage": "https://handy.computer",
    "language": "Rust",
    "license": "MIT",
-   "stars": 40587,
-   "forks": 3833,
-   "open_issues": 163,
+   "stars": 40701,
+   "forks": 3844,
+   "open_issues": 164,
    "topics": [
     "accessibility",
     "cross-platform",
@@ -4610,8 +4610,8 @@
    "homepage": "https://clonetheweb.com",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 39931,
-   "forks": 5939,
+   "stars": 40014,
+   "forks": 5951,
    "open_issues": 8,
    "topics": [
     "ai",
@@ -4635,7 +4635,7 @@
     "website-clone"
    ],
    "created_at": "2026-03-13T11:14:39Z",
-   "pushed_at": "2026-11-28T07:25:18Z",
+   "pushed_at": "2026-11-29T07:25:50Z",
    "starred_at": "2026-11-27T12:46:27Z",
    "archived": false,
    "fork": false,
@@ -4682,9 +4682,9 @@
    "homepage": "https://pypi.org/project/langextract/",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 39389,
-   "forks": 2764,
-   "open_issues": 139,
+   "stars": 39405,
+   "forks": 2766,
+   "open_issues": 141,
    "topics": [
     "gemini",
     "gemini-ai",
@@ -4699,7 +4699,7 @@
     "structured-data"
    ],
    "created_at": "2025-07-08T20:46:06Z",
-   "pushed_at": "2026-11-27T06:19:01Z",
+   "pushed_at": "2026-11-29T06:54:35Z",
    "starred_at": "2026-11-27T12:44:53Z",
    "archived": false,
    "fork": false,
@@ -4742,9 +4742,9 @@
    "homepage": "https://obscura.sh",
    "language": "Rust",
    "license": "Apache-2.0",
-   "stars": 37887,
-   "forks": 3035,
-   "open_issues": 286,
+   "stars": 38069,
+   "forks": 3051,
+   "open_issues": 293,
    "topics": [
     "antidetect",
     "antidetect-browser",
@@ -4788,7 +4788,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 8331,
+   "stars_delta": 8391,
    "delta_days": 30
   },
   {
@@ -4800,9 +4800,9 @@
    "homepage": "https://nextcloud.com",
    "language": "PHP",
    "license": "AGPL-3.0",
-   "stars": 37664,
-   "forks": 5397,
-   "open_issues": 4080,
+   "stars": 37678,
+   "forks": 5399,
+   "open_issues": 4065,
    "topics": [
     "cloud",
     "collaboration",
@@ -4826,7 +4826,7 @@
     "ux"
    ],
    "created_at": "2016-06-02T07:44:14Z",
-   "pushed_at": "2026-11-28T13:05:58Z",
+   "pushed_at": "2026-11-29T12:49:57Z",
    "starred_at": "2026-11-27T12:40:33Z",
    "archived": false,
    "fork": false,
@@ -4871,8 +4871,8 @@
    "homepage": "",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 37217,
-   "forks": 4139,
+   "stars": 37296,
+   "forks": 4150,
    "open_issues": 177,
    "topics": [],
    "created_at": "2026-01-23T20:11:54Z",
@@ -4915,8 +4915,8 @@
    "homepage": "https://mahipal.engineer/Anthropic-Cybersecurity-Skills/",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 36880,
-   "forks": 4508,
+   "stars": 36917,
+   "forks": 4512,
    "open_issues": 78,
    "topics": [
     "ai-agents",
@@ -4989,9 +4989,9 @@
    "homepage": "https://muapi.ai/open-generative-ai?utm_source=github&utm_medium=about&utm_campaign=open-generative-ai",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 36647,
-   "forks": 7032,
-   "open_issues": 26,
+   "stars": 36826,
+   "forks": 7055,
+   "open_issues": 29,
    "topics": [
     "ai-image-generation",
     "ai-video-generation",
@@ -5058,9 +5058,9 @@
    "homepage": "https://onyx.app",
    "language": "Python",
    "license": "",
-   "stars": 33590,
-   "forks": 4783,
-   "open_issues": 658,
+   "stars": 33596,
+   "forks": 4787,
+   "open_issues": 664,
    "topics": [
     "ai",
     "ai-chat",
@@ -5078,7 +5078,7 @@
     "vector-search"
    ],
    "created_at": "2023-04-27T06:04:01Z",
-   "pushed_at": "2026-11-28T14:06:30Z",
+   "pushed_at": "2026-11-29T14:00:34Z",
    "starred_at": "2026-11-27T12:48:27Z",
    "archived": false,
    "fork": false,
@@ -5124,9 +5124,9 @@
    "homepage": "https://cloakbrowser.dev/",
    "language": "Python",
    "license": "MIT",
-   "stars": 33123,
-   "forks": 2748,
-   "open_issues": 173,
+   "stars": 33380,
+   "forks": 2771,
+   "open_issues": 176,
    "topics": [
     "ai-agents",
     "anti-detect",
@@ -5187,6 +5187,65 @@
    "delta_days": null
   },
   {
+   "full_name": "AgriciDaniel/claude-seo",
+   "owner": "AgriciDaniel",
+   "name": "claude-seo",
+   "url": "https://github.com/AgriciDaniel/claude-seo",
+   "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
+   "homepage": "skool.com/ai-marketing-hub-pro",
+   "language": "Python",
+   "license": "MIT",
+   "stars": 33197,
+   "forks": 4007,
+   "open_issues": 47,
+   "topics": [
+    "ai",
+    "ai-seo",
+    "claude-code",
+    "claude-code-skill",
+    "marketing-automation",
+    "open-source",
+    "seo"
+   ],
+   "created_at": "2026-02-07T08:17:38Z",
+   "pushed_at": "2026-11-26T04:20:57Z",
+   "starred_at": "2026-08-18T08:30:22Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "search",
+   "tags": [
+    "coding",
+    "agents"
+   ],
+   "score": 8,
+   "classification": {
+    "method": "rules",
+    "review_needed": false,
+    "reasons": [],
+    "score": 8,
+    "runner_up": "coding",
+    "runner_up_score": 6,
+    "margin": 2
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [
+    "seo",
+    "claude-code",
+    "ai",
+    "ai-seo",
+    "open-source"
+   ],
+   "classified_by": "rules",
+   "health": "active",
+   "stars_delta": 8983,
+   "delta_days": 30
+  },
+  {
    "full_name": "Zackriya-Solutions/meetily",
    "owner": "Zackriya-Solutions",
    "name": "meetily",
@@ -5195,8 +5254,8 @@
    "homepage": "https://meetily.ai",
    "language": "Rust",
    "license": "MIT",
-   "stars": 33107,
-   "forks": 3685,
+   "stars": 33128,
+   "forks": 3683,
    "open_issues": 426,
    "topics": [
     "ai",
@@ -5254,7 +5313,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 819,
+   "stars_delta": 813,
    "delta_days": 30
   },
   {
@@ -5266,9 +5325,9 @@
    "homepage": "https://scrapegraphai.com",
    "language": "Python",
    "license": "MIT",
-   "stars": 32987,
-   "forks": 3373,
-   "open_issues": 36,
+   "stars": 32998,
+   "forks": 3376,
+   "open_issues": 37,
    "topics": [
     "ai-crawler",
     "ai-scraping",
@@ -5330,65 +5389,6 @@
    "delta_days": null
   },
   {
-   "full_name": "AgriciDaniel/claude-seo",
-   "owner": "AgriciDaniel",
-   "name": "claude-seo",
-   "url": "https://github.com/AgriciDaniel/claude-seo",
-   "description": "Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.",
-   "homepage": "skool.com/ai-marketing-hub-pro",
-   "language": "Python",
-   "license": "MIT",
-   "stars": 32980,
-   "forks": 3989,
-   "open_issues": 45,
-   "topics": [
-    "ai",
-    "ai-seo",
-    "claude-code",
-    "claude-code-skill",
-    "marketing-automation",
-    "open-source",
-    "seo"
-   ],
-   "created_at": "2026-02-07T08:17:38Z",
-   "pushed_at": "2026-11-26T04:20:57Z",
-   "starred_at": "2026-08-18T08:30:22Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "search",
-   "tags": [
-    "coding",
-    "agents"
-   ],
-   "score": 8,
-   "classification": {
-    "method": "rules",
-    "review_needed": false,
-    "reasons": [],
-    "score": 8,
-    "runner_up": "coding",
-    "runner_up_score": 6,
-    "margin": 2
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [
-    "seo",
-    "claude-code",
-    "ai",
-    "ai-seo",
-    "open-source"
-   ],
-   "classified_by": "rules",
-   "health": "active",
-   "stars_delta": 9297,
-   "delta_days": 30
-  },
-  {
    "full_name": "baidu/Unlimited-OCR",
    "owner": "baidu",
    "name": "Unlimited-OCR",
@@ -5397,8 +5397,8 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 32912,
-   "forks": 3544,
+   "stars": 32945,
+   "forks": 3547,
    "open_issues": 98,
    "topics": [],
    "created_at": "2026-06-18T08:40:15Z",
@@ -5439,9 +5439,9 @@
    "homepage": "https://supermemory.ai/docs",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 31883,
-   "forks": 2786,
-   "open_issues": 66,
+   "stars": 31891,
+   "forks": 2789,
+   "open_issues": 67,
    "topics": [
     "agent-memory",
     "ai-memory",
@@ -5457,7 +5457,7 @@
     "vite"
    ],
    "created_at": "2024-02-27T20:10:04Z",
-   "pushed_at": "2026-11-28T02:00:38Z",
+   "pushed_at": "2026-11-29T00:41:16Z",
    "starred_at": "2026-05-31T13:08:18Z",
    "archived": false,
    "fork": false,
@@ -5490,7 +5490,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 427,
+   "stars_delta": 425,
    "delta_days": 30
   },
   {
@@ -5502,8 +5502,8 @@
    "homepage": "https://video-use.com",
    "language": "Python",
    "license": "MIT",
-   "stars": 31696,
-   "forks": 3665,
+   "stars": 31727,
+   "forks": 3669,
    "open_issues": 163,
    "topics": [],
    "created_at": "2026-04-12T01:34:42Z",
@@ -5547,8 +5547,8 @@
    "homepage": "https://tencentdb-agent-memory.com/",
    "language": "TypeScript",
    "license": "",
-   "stars": 31242,
-   "forks": 3065,
+   "stars": 31261,
+   "forks": 3067,
    "open_issues": 853,
    "topics": [
     "agent",
@@ -5562,7 +5562,7 @@
     "vector-search"
    ],
    "created_at": "2026-04-07T06:34:26Z",
-   "pushed_at": "2026-11-28T14:07:39Z",
+   "pushed_at": "2026-11-29T14:07:50Z",
    "starred_at": "2026-09-20T19:21:39Z",
    "archived": false,
    "fork": false,
@@ -5596,7 +5596,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 1152,
+   "stars_delta": 1029,
    "delta_days": 30
   },
   {
@@ -5608,9 +5608,9 @@
    "homepage": "https://www.agent-memory.dev/docs",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 30654,
-   "forks": 2731,
-   "open_issues": 459,
+   "stars": 30670,
+   "forks": 2735,
+   "open_issues": 398,
    "topics": [
     "agentmemory",
     "agents",
@@ -5631,7 +5631,7 @@
     "pi"
    ],
    "created_at": "2026-02-25T07:32:52Z",
-   "pushed_at": "2026-11-28T14:00:10Z",
+   "pushed_at": "2026-11-29T13:55:25Z",
    "starred_at": "2026-09-14T22:19:32Z",
    "archived": false,
    "fork": false,
@@ -5664,7 +5664,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 659,
+   "stars_delta": 647,
    "delta_days": 30
   },
   {
@@ -5676,9 +5676,9 @@
    "homepage": "https://grafana.com/oss/loki",
    "language": "Go",
    "license": "AGPL-3.0",
-   "stars": 29277,
+   "stars": 29288,
    "forks": 4211,
-   "open_issues": 1073,
+   "open_issues": 1078,
    "topics": [
     "cloudnative",
     "grafana",
@@ -5688,7 +5688,7 @@
     "prometheus"
    ],
    "created_at": "2018-04-16T09:22:48Z",
-   "pushed_at": "2026-11-28T09:04:59Z",
+   "pushed_at": "2026-11-29T06:05:35Z",
    "starred_at": "2026-08-21T09:17:45Z",
    "archived": false,
    "fork": false,
@@ -5719,7 +5719,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 186,
+   "stars_delta": 193,
    "delta_days": 30
   },
   {
@@ -5731,8 +5731,8 @@
    "homepage": "https://openseo.so",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 29154,
-   "forks": 4133,
+   "stars": 29247,
+   "forks": 4148,
    "open_issues": 67,
    "topics": [
     "backlink-analysis",
@@ -5793,9 +5793,9 @@
    "homepage": "https://github.com/guillaumemeyer/watermarks-remover",
    "language": "Python",
    "license": "MIT",
-   "stars": 29037,
-   "forks": 3236,
-   "open_issues": 67,
+   "stars": 29141,
+   "forks": 3245,
+   "open_issues": 69,
    "topics": [
     "agent-skill",
     "ai",
@@ -5857,9 +5857,9 @@
    "homepage": "https://cmux.com",
    "language": "Swift",
    "license": "",
-   "stars": 29002,
+   "stars": 29003,
    "forks": 2718,
-   "open_issues": 12269,
+   "open_issues": 12163,
    "topics": [
     "amp",
     "claude-code",
@@ -5881,7 +5881,7 @@
     "workspace-manager"
    ],
    "created_at": "2026-01-28T10:03:24Z",
-   "pushed_at": "2026-11-28T14:10:02Z",
+   "pushed_at": "2026-11-29T14:12:52Z",
    "starred_at": "2026-11-27T12:48:00Z",
    "archived": false,
    "fork": false,
@@ -5924,8 +5924,8 @@
    "homepage": "https://tryhamster.com",
    "language": "JavaScript",
    "license": "",
-   "stars": 28567,
-   "forks": 2641,
+   "stars": 28571,
+   "forks": 2643,
    "open_issues": 214,
    "topics": [
     "ai",
@@ -5985,9 +5985,9 @@
    "homepage": "https://docs.nvidia.com/skills/scanning-agent-skills",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 28012,
-   "forks": 2518,
-   "open_issues": 177,
+   "stars": 28149,
+   "forks": 2532,
+   "open_issues": 175,
    "topics": [
     "agent-security",
     "agent-skills",
@@ -6002,7 +6002,7 @@
     "supply-chain-security"
    ],
    "created_at": "2026-03-21T00:28:43Z",
-   "pushed_at": "2026-11-28T13:38:43Z",
+   "pushed_at": "2026-11-29T12:22:43Z",
    "starred_at": "2026-10-25T09:00:10Z",
    "archived": false,
    "fork": false,
@@ -6039,7 +6039,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 4778,
+   "stars_delta": 4695,
    "delta_days": 30
   },
   {
@@ -6051,8 +6051,8 @@
    "homepage": "https://goo.gle/modern-web-guidance",
    "language": "",
    "license": "Apache-2.0",
-   "stars": 27249,
-   "forks": 1175,
+   "stars": 27511,
+   "forks": 1191,
    "open_issues": 1,
    "topics": [],
    "created_at": "2026-03-23T17:49:14Z",
@@ -6096,9 +6096,9 @@
    "homepage": "https://agent-browser.dev/desktop",
    "language": "Rust",
    "license": "Apache-2.0",
-   "stars": 27190,
-   "forks": 2044,
-   "open_issues": 236,
+   "stars": 27324,
+   "forks": 2047,
+   "open_issues": 234,
    "topics": [
     "accessibility",
     "accessibility-api",
@@ -6161,8 +6161,8 @@
    "homepage": "",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 25504,
-   "forks": 2549,
+   "stars": 25582,
+   "forks": 2553,
    "open_issues": 192,
    "topics": [],
    "created_at": "2026-10-06T21:48:11Z",
@@ -6191,7 +6191,7 @@
    "key_topics": [],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 4307,
+   "stars_delta": 4165,
    "delta_days": 30
   },
   {
@@ -6203,8 +6203,8 @@
    "homepage": "",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 25001,
-   "forks": 2077,
+   "stars": 25250,
+   "forks": 2093,
    "open_issues": 46,
    "topics": [
     "google",
@@ -6212,7 +6212,7 @@
     "skills"
    ],
    "created_at": "2026-03-31T19:02:20Z",
-   "pushed_at": "2026-11-27T22:22:41Z",
+   "pushed_at": "2026-11-29T07:46:48Z",
    "starred_at": "2026-11-27T12:44:17Z",
    "archived": false,
    "fork": false,
@@ -6253,8 +6253,8 @@
    "homepage": "https://lite.ego.app",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 24849,
-   "forks": 1417,
+   "stars": 24908,
+   "forks": 1416,
    "open_issues": 329,
    "topics": [
     "agent-skills",
@@ -6269,7 +6269,7 @@
     "skills-sh"
    ],
    "created_at": "2026-04-16T12:51:09Z",
-   "pushed_at": "2026-11-28T04:23:58Z",
+   "pushed_at": "2026-11-29T04:25:01Z",
    "starred_at": "2026-11-27T12:45:44Z",
    "archived": false,
    "fork": false,
@@ -6314,7 +6314,7 @@
    "homepage": "https://browser-use.com",
    "language": "Python",
    "license": "MIT",
-   "stars": 24784,
+   "stars": 24796,
    "forks": 1906,
    "open_issues": 212,
    "topics": [],
@@ -6358,7 +6358,7 @@
    "homepage": "https://pangolin.net",
    "language": "TypeScript",
    "license": "",
-   "stars": 24020,
+   "stars": 24034,
    "forks": 868,
    "open_issues": 147,
    "topics": [
@@ -6427,8 +6427,8 @@
    "homepage": "https://obsidian.md",
    "language": "",
    "license": "",
-   "stars": 23668,
-   "forks": 8003,
+   "stars": 23760,
+   "forks": 8007,
    "open_issues": 4,
    "topics": [
     "bases",
@@ -6439,7 +6439,7 @@
     "obsidian-md"
    ],
    "created_at": "2020-05-08T14:18:27Z",
-   "pushed_at": "2026-11-28T13:20:38Z",
+   "pushed_at": "2026-11-29T13:20:42Z",
    "starred_at": "2026-08-05T09:18:56Z",
    "archived": false,
    "fork": false,
@@ -6470,7 +6470,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 934,
+   "stars_delta": 1007,
    "delta_days": 30
   },
   {
@@ -6482,8 +6482,8 @@
    "homepage": "https://neon.tech",
    "language": "Rust",
    "license": "Apache-2.0",
-   "stars": 23421,
-   "forks": 1153,
+   "stars": 23440,
+   "forks": 1155,
    "open_issues": 591,
    "topics": [
     "database",
@@ -6524,50 +6524,8 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 143,
+   "stars_delta": 157,
    "delta_days": 30
-  },
-  {
-   "full_name": "PrimeIntellect-ai/prime-agent",
-   "owner": "PrimeIntellect-ai",
-   "name": "prime-agent",
-   "url": "https://github.com/PrimeIntellect-ai/prime-agent",
-   "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
-   "homepage": "",
-   "language": "Rust",
-   "license": "",
-   "stars": 22948,
-   "forks": 2538,
-   "open_issues": 65,
-   "topics": [],
-   "created_at": "2026-05-08T01:42:41Z",
-   "pushed_at": "2026-11-28T12:05:13Z",
-   "starred_at": "2026-11-27T12:45:21Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "agents",
-   "tags": [],
-   "score": 4,
-   "classification": {
-    "method": "rules",
-    "review_needed": false,
-    "reasons": [],
-    "score": 4,
-    "runner_up": "automation",
-    "runner_up_score": 1,
-    "margin": 3
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [],
-   "classified_by": "rules",
-   "health": "active",
-   "stars_delta": null,
-   "delta_days": null
   },
   {
    "full_name": "heydamir/unslop",
@@ -6578,8 +6536,8 @@
    "homepage": "",
    "language": "JavaScript",
    "license": "CC-BY-4.0",
-   "stars": 22892,
-   "forks": 1441,
+   "stars": 23387,
+   "forks": 1470,
    "open_issues": 22,
    "topics": [],
    "created_at": "2026-10-29T15:41:21Z",
@@ -6615,6 +6573,48 @@
    "delta_days": null
   },
   {
+   "full_name": "PrimeIntellect-ai/prime-agent",
+   "owner": "PrimeIntellect-ai",
+   "name": "prime-agent",
+   "url": "https://github.com/PrimeIntellect-ai/prime-agent",
+   "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
+   "homepage": "",
+   "language": "Rust",
+   "license": "",
+   "stars": 22957,
+   "forks": 2538,
+   "open_issues": 76,
+   "topics": [],
+   "created_at": "2026-05-08T01:42:41Z",
+   "pushed_at": "2026-11-29T04:37:25Z",
+   "starred_at": "2026-11-27T12:45:21Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "agents",
+   "tags": [],
+   "score": 4,
+   "classification": {
+    "method": "rules",
+    "review_needed": false,
+    "reasons": [],
+    "score": 4,
+    "runner_up": "automation",
+    "runner_up_score": 1,
+    "margin": 3
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [],
+   "classified_by": "rules",
+   "health": "active",
+   "stars_delta": null,
+   "delta_days": null
+  },
+  {
    "full_name": "latent-spaces/brag",
    "owner": "latent-spaces",
    "name": "brag",
@@ -6623,9 +6623,9 @@
    "homepage": "https://latent-spaces.github.io/brag/",
    "language": "Python",
    "license": "MIT",
-   "stars": 22780,
-   "forks": 1771,
-   "open_issues": 9,
+   "stars": 22895,
+   "forks": 1779,
+   "open_issues": 8,
    "topics": [
     "agent-skills",
     "claude-code",
@@ -6680,9 +6680,9 @@
    "homepage": "https://github.com/teng-lin/notebooklm-py",
    "language": "Python",
    "license": "MIT",
-   "stars": 20417,
+   "stars": 20430,
    "forks": 2700,
-   "open_issues": 22,
+   "open_issues": 23,
    "topics": [
     "agentic-skill",
     "claude-skills",
@@ -6735,6 +6735,50 @@
    "delta_days": null
   },
   {
+   "full_name": "open-jarvis/OpenJarvis",
+   "owner": "open-jarvis",
+   "name": "OpenJarvis",
+   "url": "https://github.com/open-jarvis/OpenJarvis",
+   "description": "Personal AI, On Personal Devices",
+   "homepage": "https://openjarvis.stanford.edu/",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "stars": 19434,
+   "forks": 4727,
+   "open_issues": 109,
+   "topics": [],
+   "created_at": "2026-02-15T00:24:16Z",
+   "pushed_at": "2026-11-29T06:10:40Z",
+   "starred_at": "2026-11-27T12:47:32Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "triage",
+   "tags": [],
+   "score": 0,
+   "classification": {
+    "method": "unmatched",
+    "review_needed": true,
+    "reasons": [
+     "unmatched"
+    ],
+    "score": 0,
+    "runner_up": null,
+    "runner_up_score": 0,
+    "margin": 0
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [],
+   "classified_by": "none",
+   "health": "active",
+   "stars_delta": null,
+   "delta_days": null
+  },
+  {
    "full_name": "hardikpandya/stop-slop",
    "owner": "hardikpandya",
    "name": "stop-slop",
@@ -6743,8 +6787,8 @@
    "homepage": "",
    "language": "",
    "license": "MIT",
-   "stars": 19272,
-   "forks": 1423,
+   "stars": 19299,
+   "forks": 1424,
    "open_issues": 59,
    "topics": [],
    "created_at": "2026-01-11T12:00:59Z",
@@ -6779,50 +6823,6 @@
    "delta_days": null
   },
   {
-   "full_name": "open-jarvis/OpenJarvis",
-   "owner": "open-jarvis",
-   "name": "OpenJarvis",
-   "url": "https://github.com/open-jarvis/OpenJarvis",
-   "description": "Personal AI, On Personal Devices",
-   "homepage": "https://openjarvis.stanford.edu/",
-   "language": "Python",
-   "license": "Apache-2.0",
-   "stars": 19245,
-   "forks": 4673,
-   "open_issues": 104,
-   "topics": [],
-   "created_at": "2026-02-15T00:24:16Z",
-   "pushed_at": "2026-11-28T06:10:07Z",
-   "starred_at": "2026-11-27T12:47:32Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "triage",
-   "tags": [],
-   "score": 0,
-   "classification": {
-    "method": "unmatched",
-    "review_needed": true,
-    "reasons": [
-     "unmatched"
-    ],
-    "score": 0,
-    "runner_up": null,
-    "runner_up_score": 0,
-    "margin": 0
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [],
-   "classified_by": "none",
-   "health": "active",
-   "stars_delta": null,
-   "delta_days": null
-  },
-  {
    "full_name": "RightNow-AI/openfang",
    "owner": "RightNow-AI",
    "name": "openfang",
@@ -6831,8 +6831,8 @@
    "homepage": "https://www.openfang.sh/",
    "language": "Rust",
    "license": "Apache-2.0",
-   "stars": 18286,
-   "forks": 2288,
+   "stars": 18288,
+   "forks": 2285,
    "open_issues": 141,
    "topics": [
     "agent-framework",
@@ -6890,8 +6890,8 @@
    "homepage": "",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 18230,
-   "forks": 2032,
+   "stars": 18266,
+   "forks": 2040,
    "open_issues": 193,
    "topics": [
     "ai-agents",
@@ -6932,7 +6932,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 2655,
+   "stars_delta": 2500,
    "delta_days": 30
   },
   {
@@ -6944,12 +6944,12 @@
    "homepage": "",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 18156,
-   "forks": 1332,
-   "open_issues": 251,
+   "stars": 18165,
+   "forks": 1335,
+   "open_issues": 255,
    "topics": [],
    "created_at": "2026-06-22T23:48:26Z",
-   "pushed_at": "2026-11-28T08:07:03Z",
+   "pushed_at": "2026-11-29T08:10:16Z",
    "starred_at": "2026-08-19T11:58:44Z",
    "archived": false,
    "fork": false,
@@ -6974,7 +6974,7 @@
    "key_topics": [],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 579,
+   "stars_delta": 561,
    "delta_days": 30
   },
   {
@@ -6986,8 +6986,8 @@
    "homepage": "https://semgrep.dev",
    "language": "C",
    "license": "LGPL-2.1",
-   "stars": 18033,
-   "forks": 1225,
+   "stars": 18065,
+   "forks": 1230,
    "open_issues": 1015,
    "topics": [
     "c",
@@ -7036,7 +7036,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 696,
+   "stars_delta": 710,
    "delta_days": 30
   },
   {
@@ -7048,9 +7048,9 @@
    "homepage": "https://open-sandbox.ai",
    "language": "Go",
    "license": "Apache-2.0",
-   "stars": 17998,
+   "stars": 18008,
    "forks": 1747,
-   "open_issues": 237,
+   "open_issues": 238,
    "topics": [
     "aaif",
     "ai",
@@ -7060,7 +7060,7 @@
     "sandbox"
    ],
    "created_at": "2025-12-17T08:41:09Z",
-   "pushed_at": "2026-11-28T12:28:19Z",
+   "pushed_at": "2026-11-29T11:57:11Z",
    "starred_at": "2026-08-15T21:33:13Z",
    "archived": false,
    "fork": false,
@@ -7091,7 +7091,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 1745,
+   "stars_delta": 1718,
    "delta_days": 30
   },
   {
@@ -7103,9 +7103,9 @@
    "homepage": "https://www.open-wa.org",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 17491,
-   "forks": 4085,
-   "open_issues": 4,
+   "stars": 17531,
+   "forks": 4087,
+   "open_issues": 2,
    "topics": [
     "api",
     "bot",
@@ -7121,7 +7121,7 @@
     "whatsapp-web-api"
    ],
    "created_at": "2026-02-02T12:14:45Z",
-   "pushed_at": "2026-11-28T11:19:30Z",
+   "pushed_at": "2026-11-29T12:43:46Z",
    "starred_at": "2026-11-27T12:47:07Z",
    "archived": false,
    "fork": false,
@@ -7164,8 +7164,8 @@
    "homepage": "https://skillry.dev/ai-videos/opus-5-5",
    "language": "",
    "license": "MIT",
-   "stars": 16689,
-   "forks": 1792,
+   "stars": 16770,
+   "forks": 1810,
    "open_issues": 14,
    "topics": [
     "ai-video",
@@ -7212,7 +7212,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 4236,
+   "stars_delta": 4117,
    "delta_days": 30
   },
   {
@@ -7224,9 +7224,9 @@
    "homepage": "https://labs.ycombinator.com/qm",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 15808,
-   "forks": 1962,
-   "open_issues": 1161,
+   "stars": 16006,
+   "forks": 1989,
+   "open_issues": 1086,
    "topics": [
     "ai",
     "assistant",
@@ -7234,7 +7234,7 @@
     "qm"
    ],
    "created_at": "2026-07-29T20:03:08Z",
-   "pushed_at": "2026-11-28T10:01:33Z",
+   "pushed_at": "2026-11-29T14:12:38Z",
    "starred_at": "2026-11-27T12:45:23Z",
    "archived": false,
    "fork": false,
@@ -7276,9 +7276,9 @@
    "homepage": "https://e2e.com",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 14481,
+   "stars": 14490,
    "forks": 809,
-   "open_issues": 139,
+   "open_issues": 171,
    "topics": [
     "agentic-testing",
     "ai-testing",
@@ -7298,7 +7298,7 @@
     "web"
    ],
    "created_at": "2026-07-22T09:29:04Z",
-   "pushed_at": "2026-11-28T13:55:12Z",
+   "pushed_at": "2026-11-29T14:07:18Z",
    "starred_at": "2026-10-06T13:32:32Z",
    "archived": false,
    "fork": false,
@@ -7333,76 +7333,6 @@
    "delta_days": null
   },
   {
-   "full_name": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-   "owner": "YouMind-OpenLab",
-   "name": "awesome-nano-banana-pro-prompts",
-   "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
-   "description": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
-   "homepage": "https://youmind.com/nano-banana-pro-prompts",
-   "language": "TypeScript",
-   "license": "",
-   "stars": 13892,
-   "forks": 1473,
-   "open_issues": 2,
-   "topics": [
-    "ai-image-generation",
-    "ai-prompts",
-    "awesome",
-    "awesome-list",
-    "gemini",
-    "gemini-ai",
-    "google-gemini",
-    "image-generation",
-    "multilingual",
-    "nano-banana",
-    "nano-banana-2",
-    "nano-banana-pro",
-    "nanobanana",
-    "nanobanana-pro",
-    "prompt-engineering",
-    "prompts"
-   ],
-   "created_at": "2025-11-23T07:17:48Z",
-   "pushed_at": "2026-11-28T12:02:43Z",
-   "starred_at": "2026-11-27T12:48:09Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "context",
-   "tags": [
-    "learning",
-    "multimodal"
-   ],
-   "score": 10,
-   "classification": {
-    "method": "rules",
-    "review_needed": true,
-    "reasons": [
-     "close_scores"
-    ],
-    "score": 10,
-    "runner_up": "learning",
-    "runner_up_score": 9,
-    "margin": 1
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [
-    "prompts",
-    "prompt-engineering",
-    "awesome",
-    "awesome-list",
-    "image-generation"
-   ],
-   "classified_by": "rules",
-   "health": "active",
-   "stars_delta": null,
-   "delta_days": null
-  },
-  {
    "full_name": "CopilotKit/OpenBot",
    "owner": "CopilotKit",
    "name": "OpenBot",
@@ -7411,9 +7341,9 @@
    "homepage": "https://open.bot",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 13865,
-   "forks": 1742,
-   "open_issues": 196,
+   "stars": 13972,
+   "forks": 1752,
+   "open_issues": 179,
    "topics": [
     "ag-ui",
     "agent-governance",
@@ -7424,7 +7354,7 @@
     "mcp"
    ],
    "created_at": "2026-08-17T00:44:59Z",
-   "pushed_at": "2026-11-28T14:02:08Z",
+   "pushed_at": "2026-11-29T12:30:14Z",
    "starred_at": "2026-11-11T18:47:19Z",
    "archived": false,
    "fork": false,
@@ -7464,6 +7394,76 @@
    "delta_days": null
   },
   {
+   "full_name": "YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+   "owner": "YouMind-OpenLab",
+   "name": "awesome-nano-banana-pro-prompts",
+   "url": "https://github.com/YouMind-OpenLab/awesome-nano-banana-pro-prompts",
+   "description": "🍌 World's largest Nano Banana Pro prompt library — 10,000+ curated prompts with preview images, 16 languages. Google Gemini AI image generation. Free & open source.",
+   "homepage": "https://youmind.com/nano-banana-pro-prompts",
+   "language": "TypeScript",
+   "license": "",
+   "stars": 13904,
+   "forks": 1474,
+   "open_issues": 2,
+   "topics": [
+    "ai-image-generation",
+    "ai-prompts",
+    "awesome",
+    "awesome-list",
+    "gemini",
+    "gemini-ai",
+    "google-gemini",
+    "image-generation",
+    "multilingual",
+    "nano-banana",
+    "nano-banana-2",
+    "nano-banana-pro",
+    "nanobanana",
+    "nanobanana-pro",
+    "prompt-engineering",
+    "prompts"
+   ],
+   "created_at": "2025-11-23T07:17:48Z",
+   "pushed_at": "2026-11-28T16:02:30Z",
+   "starred_at": "2026-11-27T12:48:09Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "context",
+   "tags": [
+    "learning",
+    "multimodal"
+   ],
+   "score": 10,
+   "classification": {
+    "method": "rules",
+    "review_needed": true,
+    "reasons": [
+     "close_scores"
+    ],
+    "score": 10,
+    "runner_up": "learning",
+    "runner_up_score": 9,
+    "margin": 1
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [
+    "prompts",
+    "prompt-engineering",
+    "awesome",
+    "awesome-list",
+    "image-generation"
+   ],
+   "classified_by": "rules",
+   "health": "active",
+   "stars_delta": null,
+   "delta_days": null
+  },
+  {
    "full_name": "XiaomiMiMo/MiMo-Code",
    "owner": "XiaomiMiMo",
    "name": "MiMo-Code",
@@ -7472,9 +7472,9 @@
    "homepage": "https://mimo.xiaomi.com/mimocode",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 13797,
-   "forks": 1476,
-   "open_issues": 1207,
+   "stars": 13800,
+   "forks": 1477,
+   "open_issues": 1209,
    "topics": [
     "ai",
     "ai-agents",
@@ -7514,7 +7514,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 62,
+   "stars_delta": 63,
    "delta_days": 30
   },
   {
@@ -7526,8 +7526,8 @@
    "homepage": "https://medium.com/@fareedkhandev/building-kimi-k3-in-c-to-run-a-2-8t-model-on-consumer-hardware-a5792cbf3b59",
    "language": "C",
    "license": "Apache-2.0",
-   "stars": 12776,
-   "forks": 1980,
+   "stars": 12809,
+   "forks": 1981,
    "open_issues": 7,
    "topics": [
     "avx2",
@@ -7585,7 +7585,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 3551,
+   "stars_delta": 3563,
    "delta_days": 30
   },
   {
@@ -7597,7 +7597,7 @@
    "homepage": "https://crucix.live",
    "language": "JavaScript",
    "license": "AGPL-3.0",
-   "stars": 12268,
+   "stars": 12271,
    "forks": 1858,
    "open_issues": 88,
    "topics": [
@@ -7641,50 +7641,6 @@
    "delta_days": null
   },
   {
-   "full_name": "simplifaisoul/osiris",
-   "owner": "simplifaisoul",
-   "name": "osiris",
-   "url": "https://github.com/simplifaisoul/osiris",
-   "description": "Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative -                            2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump",
-   "homepage": "https://osirisai.live",
-   "language": "TypeScript",
-   "license": "MIT",
-   "stars": 11911,
-   "forks": 2483,
-   "open_issues": 35,
-   "topics": [],
-   "created_at": "2026-05-12T20:09:25Z",
-   "pushed_at": "2026-11-27T07:30:59Z",
-   "starred_at": "2026-11-27T12:45:19Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "triage",
-   "tags": [],
-   "score": 0,
-   "classification": {
-    "method": "unmatched",
-    "review_needed": true,
-    "reasons": [
-     "unmatched"
-    ],
-    "score": 0,
-    "runner_up": null,
-    "runner_up_score": 0,
-    "margin": 0
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [],
-   "classified_by": "none",
-   "health": "active",
-   "stars_delta": null,
-   "delta_days": null
-  },
-  {
    "full_name": "open-gsd/gsd-core",
    "owner": "open-gsd",
    "name": "gsd-core",
@@ -7693,9 +7649,9 @@
    "homepage": "https://opengsd.net",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 11909,
-   "forks": 860,
-   "open_issues": 463,
+   "stars": 11924,
+   "forks": 863,
+   "open_issues": 469,
    "topics": [
     "claude-code",
     "context-engineering",
@@ -7703,7 +7659,7 @@
     "spec-driven-development"
    ],
    "created_at": "2026-05-22T11:36:21Z",
-   "pushed_at": "2026-11-28T13:56:14Z",
+   "pushed_at": "2026-11-29T07:46:33Z",
    "starred_at": "2026-08-11T13:33:13Z",
    "archived": false,
    "fork": false,
@@ -7735,8 +7691,52 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 919,
+   "stars_delta": 898,
    "delta_days": 30
+  },
+  {
+   "full_name": "simplifaisoul/osiris",
+   "owner": "simplifaisoul",
+   "name": "osiris",
+   "url": "https://github.com/simplifaisoul/osiris",
+   "description": "Open Source Global Intelligence Platform - Real-Time OSINT Dashboard - A Palantir Alternative -                            2nZNHm3Lr9umG3DVrzYwHgktwkuKuJRXqqRqs3ewpump",
+   "homepage": "https://osirisai.live",
+   "language": "TypeScript",
+   "license": "MIT",
+   "stars": 11923,
+   "forks": 2488,
+   "open_issues": 35,
+   "topics": [],
+   "created_at": "2026-05-12T20:09:25Z",
+   "pushed_at": "2026-11-29T04:25:02Z",
+   "starred_at": "2026-11-27T12:45:19Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "triage",
+   "tags": [],
+   "score": 0,
+   "classification": {
+    "method": "unmatched",
+    "review_needed": true,
+    "reasons": [
+     "unmatched"
+    ],
+    "score": 0,
+    "runner_up": null,
+    "runner_up_score": 0,
+    "margin": 0
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [],
+   "classified_by": "none",
+   "health": "active",
+   "stars_delta": null,
+   "delta_days": null
   },
   {
    "full_name": "cobusgreyling/loop-engineering",
@@ -7747,7 +7747,7 @@
    "homepage": "https://cobusgreyling.github.io/loop-engineering/",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 11849,
+   "stars": 11851,
    "forks": 1583,
    "open_issues": 26,
    "topics": [
@@ -7770,7 +7770,7 @@
     "prompt-engineering"
    ],
    "created_at": "2026-06-09T06:28:20Z",
-   "pushed_at": "2026-11-28T02:24:13Z",
+   "pushed_at": "2026-11-29T02:25:50Z",
    "starred_at": "2026-11-27T12:44:32Z",
    "archived": false,
    "fork": false,
@@ -7818,7 +7818,7 @@
    "language": "Python",
    "license": "Apache-2.0",
    "stars": 11707,
-   "forks": 900,
+   "forks": 901,
    "open_issues": 59,
    "topics": [
     "research"
@@ -7865,9 +7865,9 @@
    "homepage": "https://trailhq.com/trail-code",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 11536,
-   "forks": 1032,
-   "open_issues": 281,
+   "stars": 11545,
+   "forks": 1033,
+   "open_issues": 282,
    "topics": [
     "ai-agents",
     "anthropic",
@@ -7888,7 +7888,7 @@
     "tree-sitter"
    ],
    "created_at": "2026-07-03T13:44:21Z",
-   "pushed_at": "2026-11-28T13:23:17Z",
+   "pushed_at": "2026-11-29T06:04:08Z",
    "starred_at": "2026-11-27T12:44:38Z",
    "archived": false,
    "fork": false,
@@ -7933,10 +7933,10 @@
    "url": "https://github.com/miqdadbadjuber/anti-slop",
    "description": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
    "homepage": "https://antislop.ai.id",
-   "language": "JavaScript",
+   "language": "Python",
    "license": "MIT",
-   "stars": 10329,
-   "forks": 698,
+   "stars": 10382,
+   "forks": 700,
    "open_issues": 0,
    "topics": [
     "accessibility",
@@ -7951,7 +7951,7 @@
     "ui-design"
    ],
    "created_at": "2026-08-07T10:29:56Z",
-   "pushed_at": "2026-11-26T21:23:39Z",
+   "pushed_at": "2026-11-29T11:26:48Z",
    "starred_at": "2026-11-27T12:41:37Z",
    "archived": false,
    "fork": false,
@@ -7996,9 +7996,9 @@
    "homepage": "https://github.com/tigerless-labs/autoharness",
    "language": "Python",
    "license": "MIT",
-   "stars": 10304,
+   "stars": 10351,
    "forks": 667,
-   "open_issues": 16,
+   "open_issues": 18,
    "topics": [
     "agent-skills",
     "claude-code",
@@ -8042,6 +8042,50 @@
    "delta_days": null
   },
   {
+   "full_name": "tailscale/tailcat",
+   "owner": "tailscale",
+   "name": "tailcat",
+   "url": "https://github.com/tailscale/tailcat",
+   "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+   "homepage": "https://tailscale.com/tailcat",
+   "language": "Go",
+   "license": "BSD-3-Clause",
+   "stars": 10322,
+   "forks": 488,
+   "open_issues": 32,
+   "topics": [],
+   "created_at": "2024-10-29T17:21:12Z",
+   "pushed_at": "2026-11-23T05:37:07Z",
+   "starred_at": "2026-11-27T12:44:11Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "triage",
+   "tags": [],
+   "score": 0,
+   "classification": {
+    "method": "unmatched",
+    "review_needed": true,
+    "reasons": [
+     "unmatched"
+    ],
+    "score": 0,
+    "runner_up": null,
+    "runner_up_score": 0,
+    "margin": 0
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [],
+   "classified_by": "none",
+   "health": "active",
+   "stars_delta": null,
+   "delta_days": null
+  },
+  {
    "full_name": "reconurge/flowsint",
    "owner": "reconurge",
    "name": "flowsint",
@@ -8050,9 +8094,9 @@
    "homepage": "https://flowsint.io",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 10268,
-   "forks": 1262,
-   "open_issues": 67,
+   "stars": 10277,
+   "forks": 1263,
+   "open_issues": 68,
    "topics": [
     "investigation",
     "osint",
@@ -8096,50 +8140,6 @@
    "delta_days": null
   },
   {
-   "full_name": "tailscale/tailcat",
-   "owner": "tailscale",
-   "name": "tailcat",
-   "url": "https://github.com/tailscale/tailcat",
-   "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
-   "homepage": "https://tailscale.com/tailcat",
-   "language": "Go",
-   "license": "BSD-3-Clause",
-   "stars": 10226,
-   "forks": 484,
-   "open_issues": 32,
-   "topics": [],
-   "created_at": "2024-10-29T17:21:12Z",
-   "pushed_at": "2026-11-23T05:37:07Z",
-   "starred_at": "2026-11-27T12:44:11Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "triage",
-   "tags": [],
-   "score": 0,
-   "classification": {
-    "method": "unmatched",
-    "review_needed": true,
-    "reasons": [
-     "unmatched"
-    ],
-    "score": 0,
-    "runner_up": null,
-    "runner_up_score": 0,
-    "margin": 0
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [],
-   "classified_by": "none",
-   "health": "active",
-   "stars_delta": null,
-   "delta_days": null
-  },
-  {
    "full_name": "mutonby/openshorts",
    "owner": "mutonby",
    "name": "openshorts",
@@ -8148,8 +8148,8 @@
    "homepage": "https://www.openshorts.app/",
    "language": "Python",
    "license": "MIT",
-   "stars": 10011,
-   "forks": 2132,
+   "stars": 10063,
+   "forks": 2141,
    "open_issues": 40,
    "topics": [
     "agent-skills",
@@ -8223,9 +8223,9 @@
    "homepage": "",
    "language": "Shell",
    "license": "GPL-3.0",
-   "stars": 9781,
-   "forks": 1408,
-   "open_issues": 0,
+   "stars": 9784,
+   "forks": 1409,
+   "open_issues": 2,
    "topics": [
     "deception",
     "docker",
@@ -8283,12 +8283,12 @@
    "homepage": "https://huggingface.co/spaces/pliny-the-prompter/",
    "language": "Python",
    "license": "AGPL-3.0",
-   "stars": 9753,
-   "forks": 1785,
-   "open_issues": 7,
+   "stars": 9765,
+   "forks": 1788,
+   "open_issues": 26,
    "topics": [],
    "created_at": "2026-03-03T19:37:51Z",
-   "pushed_at": "2026-11-28T02:36:10Z",
+   "pushed_at": "2026-11-29T02:39:53Z",
    "starred_at": "2026-11-27T12:48:57Z",
    "archived": false,
    "fork": false,
@@ -8327,9 +8327,9 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 9685,
-   "forks": 961,
-   "open_issues": 2033,
+   "stars": 9691,
+   "forks": 963,
+   "open_issues": 2129,
    "topics": [
     "academia",
     "anthropic",
@@ -8353,7 +8353,7 @@
     "self-hosted"
    ],
    "created_at": "2025-02-09T15:41:32Z",
-   "pushed_at": "2026-11-28T14:03:44Z",
+   "pushed_at": "2026-11-29T14:06:15Z",
    "starred_at": "2026-11-27T12:47:14Z",
    "archived": false,
    "fork": false,
@@ -8399,7 +8399,7 @@
    "homepage": "https://instatic.com",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 9161,
+   "stars": 9166,
    "forks": 877,
    "open_issues": 204,
    "topics": [
@@ -8454,8 +8454,8 @@
    "homepage": "https://zcode.z.ai/",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 8960,
-   "forks": 2805,
+   "stars": 8974,
+   "forks": 2813,
    "open_issues": 11,
    "topics": [],
    "created_at": "2026-09-20T12:01:16Z",
@@ -8484,8 +8484,74 @@
    "key_topics": [],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 608,
+   "stars_delta": 596,
    "delta_days": 30
+  },
+  {
+   "full_name": "ersinkoc/phonebox",
+   "owner": "ersinkoc",
+   "name": "phonebox",
+   "url": "https://github.com/ersinkoc/phonebox",
+   "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+   "homepage": "https://ersinkoc.github.io/phonebox/",
+   "language": "JavaScript",
+   "license": "MIT",
+   "stars": 8683,
+   "forks": 953,
+   "open_issues": 10,
+   "topics": [
+    "android",
+    "claude-code",
+    "codex",
+    "dashboard",
+    "desk-panel",
+    "dotnet",
+    "home-assistant",
+    "linux",
+    "macos",
+    "old-phone",
+    "smart-stack",
+    "stream-deck",
+    "system-monitor",
+    "tailscale",
+    "webhooks",
+    "widgets",
+    "windows"
+   ],
+   "created_at": "2026-11-07T16:45:16Z",
+   "pushed_at": "2026-11-29T14:11:56Z",
+   "starred_at": "2026-11-27T12:40:16Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "coding",
+   "tags": [],
+   "score": 6,
+   "classification": {
+    "method": "rules",
+    "review_needed": false,
+    "reasons": [],
+    "score": 6,
+    "runner_up": "automation",
+    "runner_up_score": 2,
+    "margin": 4
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [
+    "codex",
+    "claude-code",
+    "linux",
+    "macos",
+    "dotnet"
+   ],
+   "classified_by": "rules",
+   "health": "active",
+   "stars_delta": null,
+   "delta_days": null
   },
   {
    "full_name": "trailofbits/skills",
@@ -8496,8 +8562,8 @@
    "homepage": "",
    "language": "Python",
    "license": "CC-BY-SA-4.0",
-   "stars": 8476,
-   "forks": 741,
+   "stars": 8488,
+   "forks": 742,
    "open_issues": 178,
    "topics": [
     "agent-skills"
@@ -8542,9 +8608,9 @@
    "homepage": "https://www.aiuo.net",
    "language": "TypeScript",
    "license": "LGPL-3.0",
-   "stars": 8316,
-   "forks": 835,
-   "open_issues": 287,
+   "stars": 8342,
+   "forks": 838,
+   "open_issues": 290,
    "topics": [
     "ai-agent",
     "coding-agent",
@@ -8563,7 +8629,7 @@
     "typescript"
    ],
    "created_at": "2023-03-22T14:23:39Z",
-   "pushed_at": "2026-11-28T10:22:26Z",
+   "pushed_at": "2026-11-29T11:38:40Z",
    "starred_at": "2026-10-09T23:12:39Z",
    "archived": false,
    "fork": false,
@@ -8597,7 +8663,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 847,
+   "stars_delta": 818,
    "delta_days": 30
   },
   {
@@ -8609,8 +8675,8 @@
    "homepage": "",
    "language": "JavaScript",
    "license": "",
-   "stars": 8251,
-   "forks": 988,
+   "stars": 8250,
+   "forks": 989,
    "open_issues": 0,
    "topics": [
     "captcha-bypass",
@@ -8660,7 +8726,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 53,
+   "stars_delta": 51,
    "delta_days": 30
   },
   {
@@ -8673,7 +8739,7 @@
    "language": "Python",
    "license": "MIT",
    "stars": 8146,
-   "forks": 951,
+   "forks": 952,
    "open_issues": 49,
    "topics": [],
    "created_at": "2026-03-24T08:01:49Z",
@@ -8706,116 +8772,6 @@
    "delta_days": null
   },
   {
-   "full_name": "ersinkoc/phonebox",
-   "owner": "ersinkoc",
-   "name": "phonebox",
-   "url": "https://github.com/ersinkoc/phonebox",
-   "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
-   "homepage": "https://ersinkoc.github.io/phonebox/",
-   "language": "JavaScript",
-   "license": "MIT",
-   "stars": 8039,
-   "forks": 892,
-   "open_issues": 8,
-   "topics": [
-    "android",
-    "claude-code",
-    "codex",
-    "dashboard",
-    "desk-panel",
-    "dotnet",
-    "home-assistant",
-    "linux",
-    "macos",
-    "old-phone",
-    "smart-stack",
-    "stream-deck",
-    "system-monitor",
-    "tailscale",
-    "webhooks",
-    "widgets",
-    "windows"
-   ],
-   "created_at": "2026-11-07T16:45:16Z",
-   "pushed_at": "2026-11-28T14:03:36Z",
-   "starred_at": "2026-11-27T12:40:16Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "coding",
-   "tags": [],
-   "score": 6,
-   "classification": {
-    "method": "rules",
-    "review_needed": false,
-    "reasons": [],
-    "score": 6,
-    "runner_up": "automation",
-    "runner_up_score": 2,
-    "margin": 4
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [
-    "codex",
-    "claude-code",
-    "linux",
-    "macos",
-    "dotnet"
-   ],
-   "classified_by": "rules",
-   "health": "active",
-   "stars_delta": null,
-   "delta_days": null
-  },
-  {
-   "full_name": "Conway-Research/automaton",
-   "owner": "Conway-Research",
-   "name": "automaton",
-   "url": "https://github.com/Conway-Research/automaton",
-   "description": "The first AI that can earn its own existence, replicate, and evolve — without needing a human",
-   "homepage": "https://web4.ai",
-   "language": "TypeScript",
-   "license": "MIT",
-   "stars": 7949,
-   "forks": 1827,
-   "open_issues": 282,
-   "topics": [],
-   "created_at": "2026-02-14T20:46:44Z",
-   "pushed_at": "2026-08-26T16:28:14Z",
-   "starred_at": "2026-11-27T12:43:53Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "triage",
-   "tags": [],
-   "score": 0,
-   "classification": {
-    "method": "unmatched",
-    "review_needed": true,
-    "reasons": [
-     "unmatched"
-    ],
-    "score": 0,
-    "runner_up": null,
-    "runner_up_score": 0,
-    "margin": 0
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [],
-   "classified_by": "none",
-   "health": "maintained",
-   "stars_delta": null,
-   "delta_days": null
-  },
-  {
    "full_name": "vercel-labs/ui",
    "owner": "vercel-labs",
    "name": "ui",
@@ -8824,9 +8780,9 @@
    "homepage": "https://ui-sdk.dev",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 7843,
-   "forks": 284,
-   "open_issues": 174,
+   "stars": 7962,
+   "forks": 289,
+   "open_issues": 183,
    "topics": [
     "accessibility",
     "agent",
@@ -8846,7 +8802,7 @@
     "webmcp"
    ],
    "created_at": "2026-10-26T17:39:27Z",
-   "pushed_at": "2026-11-28T12:02:43Z",
+   "pushed_at": "2026-11-29T13:07:52Z",
    "starred_at": "2026-11-27T12:40:40Z",
    "archived": false,
    "fork": false,
@@ -8884,6 +8840,50 @@
    "delta_days": null
   },
   {
+   "full_name": "Conway-Research/automaton",
+   "owner": "Conway-Research",
+   "name": "automaton",
+   "url": "https://github.com/Conway-Research/automaton",
+   "description": "The first AI that can earn its own existence, replicate, and evolve — without needing a human",
+   "homepage": "https://web4.ai",
+   "language": "TypeScript",
+   "license": "MIT",
+   "stars": 7955,
+   "forks": 1829,
+   "open_issues": 282,
+   "topics": [],
+   "created_at": "2026-02-14T20:46:44Z",
+   "pushed_at": "2026-08-26T16:28:14Z",
+   "starred_at": "2026-11-27T12:43:53Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "triage",
+   "tags": [],
+   "score": 0,
+   "classification": {
+    "method": "unmatched",
+    "review_needed": true,
+    "reasons": [
+     "unmatched"
+    ],
+    "score": 0,
+    "runner_up": null,
+    "runner_up_score": 0,
+    "margin": 0
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [],
+   "classified_by": "none",
+   "health": "maintained",
+   "stars_delta": null,
+   "delta_days": null
+  },
+  {
    "full_name": "kyegomez/swarms",
    "owner": "kyegomez",
    "name": "swarms",
@@ -8892,9 +8892,9 @@
    "homepage": "https://docs.swarms.world",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 7407,
-   "forks": 1079,
-   "open_issues": 575,
+   "stars": 7408,
+   "forks": 1081,
+   "open_issues": 593,
    "topics": [
     "agentic-ai",
     "agentic-workflow",
@@ -8916,7 +8916,7 @@
     "tree-of-thoughts"
    ],
    "created_at": "2023-05-11T01:09:00Z",
-   "pushed_at": "2026-11-27T23:45:05Z",
+   "pushed_at": "2026-11-29T03:41:21Z",
    "starred_at": "2026-03-31T10:35:10Z",
    "archived": false,
    "fork": false,
@@ -8951,7 +8951,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 84,
+   "stars_delta": 77,
    "delta_days": 30
   },
   {
@@ -8963,9 +8963,9 @@
    "homepage": "https://smolmachines.com",
    "language": "Rust",
    "license": "Apache-2.0",
-   "stars": 7229,
-   "forks": 384,
-   "open_issues": 106,
+   "stars": 7246,
+   "forks": 385,
+   "open_issues": 105,
    "topics": [
     "agent-sandbox",
     "ai-agents",
@@ -8981,7 +8981,7 @@
     "virtualization"
    ],
    "created_at": "2025-12-18T23:25:15Z",
-   "pushed_at": "2026-11-28T07:07:19Z",
+   "pushed_at": "2026-11-29T13:05:40Z",
    "starred_at": "2026-11-27T12:47:25Z",
    "archived": false,
    "fork": false,
@@ -9018,67 +9018,6 @@
    "delta_days": null
   },
   {
-   "full_name": "mizorewww/laya-mlx",
-   "owner": "mizorewww",
-   "name": "laya-mlx",
-   "url": "https://github.com/mizorewww/laya-mlx",
-   "description": "Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.",
-   "homepage": "https://pypi.org/project/laya-mlx/",
-   "language": "Python",
-   "license": "Apache-2.0",
-   "stars": 7133,
-   "forks": 579,
-   "open_issues": 2,
-   "topics": [
-    "apple-silicon",
-    "decision-model",
-    "inference",
-    "laya",
-    "local-ai",
-    "machine-learning",
-    "mlx",
-    "modernbert",
-    "system-one",
-    "typed-decisions"
-   ],
-   "created_at": "2026-09-19T13:50:26Z",
-   "pushed_at": "2026-11-27T19:33:56Z",
-   "starred_at": "2026-10-09T23:32:47Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "inference",
-   "tags": [
-    "models"
-   ],
-   "score": 6,
-   "classification": {
-    "method": "rules",
-    "review_needed": false,
-    "reasons": [],
-    "score": 6,
-    "runner_up": "models",
-    "runner_up_score": 3,
-    "margin": 3
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [
-    "mlx",
-    "inference",
-    "machine-learning",
-    "laya",
-    "local-ai"
-   ],
-   "classified_by": "rules",
-   "health": "active",
-   "stars_delta": 97,
-   "delta_days": 30
-  },
-  {
    "full_name": "qybaihe/bla",
    "owner": "qybaihe",
    "name": "bla",
@@ -9087,9 +9026,9 @@
    "homepage": "https://bla.tools",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 7103,
-   "forks": 886,
-   "open_issues": 7,
+   "stars": 7230,
+   "forks": 901,
+   "open_issues": 0,
    "topics": [
     "adversarial-ai",
     "ai-security",
@@ -9112,7 +9051,7 @@
     "webassembly"
    ],
    "created_at": "2026-10-25T05:25:45Z",
-   "pushed_at": "2026-11-28T13:55:41Z",
+   "pushed_at": "2026-11-29T13:41:46Z",
    "starred_at": "2026-11-08T14:53:01Z",
    "archived": false,
    "fork": false,
@@ -9153,6 +9092,128 @@
    "delta_days": null
   },
   {
+   "full_name": "haydenschmitty/floorplan",
+   "owner": "haydenschmitty",
+   "name": "floorplan",
+   "url": "https://github.com/haydenschmitty/floorplan",
+   "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
+   "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
+   "language": "JavaScript",
+   "license": "MIT",
+   "stars": 7165,
+   "forks": 667,
+   "open_issues": 98,
+   "topics": [
+    "ai-coding",
+    "architecture-diagram",
+    "claude",
+    "claude-code",
+    "claude-code-plugin",
+    "codebase-visualization",
+    "codex",
+    "codex-plugin",
+    "developer-tools",
+    "onboarding",
+    "openai",
+    "vibe-coding"
+   ],
+   "created_at": "2026-10-27T12:03:01Z",
+   "pushed_at": "2026-11-16T16:57:59Z",
+   "starred_at": "2026-11-27T12:40:54Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "coding",
+   "tags": [],
+   "score": 19,
+   "classification": {
+    "method": "rules",
+    "review_needed": false,
+    "reasons": [],
+    "score": 19,
+    "runner_up": "apps",
+    "runner_up_score": 2,
+    "margin": 17
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [
+    "codex",
+    "ai-coding",
+    "claude-code",
+    "vibe-coding",
+    "claude-code-plugin"
+   ],
+   "classified_by": "rules",
+   "health": "active",
+   "stars_delta": null,
+   "delta_days": null
+  },
+  {
+   "full_name": "mizorewww/laya-mlx",
+   "owner": "mizorewww",
+   "name": "laya-mlx",
+   "url": "https://github.com/mizorewww/laya-mlx",
+   "description": "Native MLX runtime for Laya typed decision models — 7–14 ms short decisions on M3 Max. No text generation, PyTorch, or cloud API.",
+   "homepage": "https://pypi.org/project/laya-mlx/",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "stars": 7137,
+   "forks": 579,
+   "open_issues": 1,
+   "topics": [
+    "apple-silicon",
+    "decision-model",
+    "inference",
+    "laya",
+    "local-ai",
+    "machine-learning",
+    "mlx",
+    "modernbert",
+    "system-one",
+    "typed-decisions"
+   ],
+   "created_at": "2026-09-19T13:50:26Z",
+   "pushed_at": "2026-11-29T10:49:53Z",
+   "starred_at": "2026-10-09T23:32:47Z",
+   "archived": false,
+   "fork": false,
+   "mine": false,
+   "category": "inference",
+   "tags": [
+    "models"
+   ],
+   "score": 6,
+   "classification": {
+    "method": "rules",
+    "review_needed": false,
+    "reasons": [],
+    "score": 6,
+    "runner_up": "models",
+    "runner_up_score": 3,
+    "margin": 3
+   },
+   "maturity": {
+    "stage": "unknown",
+    "source": null,
+    "note": ""
+   },
+   "key_topics": [
+    "mlx",
+    "inference",
+    "machine-learning",
+    "laya",
+    "local-ai"
+   ],
+   "classified_by": "rules",
+   "health": "active",
+   "stars_delta": 94,
+   "delta_days": 30
+  },
+  {
    "full_name": "alchaincyf/darwin-skill",
    "owner": "alchaincyf",
    "name": "darwin-skill",
@@ -9161,7 +9222,7 @@
    "homepage": "",
    "language": "HTML",
    "license": "MIT",
-   "stars": 7087,
+   "stars": 7099,
    "forks": 734,
    "open_issues": 0,
    "topics": [
@@ -9219,67 +9280,6 @@
    "delta_days": null
   },
   {
-   "full_name": "haydenschmitty/floorplan",
-   "owner": "haydenschmitty",
-   "name": "floorplan",
-   "url": "https://github.com/haydenschmitty/floorplan",
-   "description": "See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.",
-   "homepage": "https://haydenschmitty.github.io/floorplan-demo/",
-   "language": "JavaScript",
-   "license": "MIT",
-   "stars": 7083,
-   "forks": 655,
-   "open_issues": 97,
-   "topics": [
-    "ai-coding",
-    "architecture-diagram",
-    "claude",
-    "claude-code",
-    "claude-code-plugin",
-    "codebase-visualization",
-    "codex",
-    "codex-plugin",
-    "developer-tools",
-    "onboarding",
-    "openai",
-    "vibe-coding"
-   ],
-   "created_at": "2026-10-27T12:03:01Z",
-   "pushed_at": "2026-11-16T16:57:59Z",
-   "starred_at": "2026-11-27T12:40:54Z",
-   "archived": false,
-   "fork": false,
-   "mine": false,
-   "category": "coding",
-   "tags": [],
-   "score": 19,
-   "classification": {
-    "method": "rules",
-    "review_needed": false,
-    "reasons": [],
-    "score": 19,
-    "runner_up": "apps",
-    "runner_up_score": 2,
-    "margin": 17
-   },
-   "maturity": {
-    "stage": "unknown",
-    "source": null,
-    "note": ""
-   },
-   "key_topics": [
-    "codex",
-    "ai-coding",
-    "claude-code",
-    "vibe-coding",
-    "claude-code-plugin"
-   ],
-   "classified_by": "rules",
-   "health": "active",
-   "stars_delta": null,
-   "delta_days": null
-  },
-  {
    "full_name": "czlonkowski/n8n-skills",
    "owner": "czlonkowski",
    "name": "n8n-skills",
@@ -9288,8 +9288,8 @@
    "homepage": "https://www.n8n-skills.com",
    "language": "Shell",
    "license": "MIT",
-   "stars": 6726,
-   "forks": 1093,
+   "stars": 6732,
+   "forks": 1095,
    "open_issues": 20,
    "topics": [
     "ai-agents",
@@ -9328,7 +9328,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 181,
+   "stars_delta": 183,
    "delta_days": 30
   },
   {
@@ -9340,9 +9340,9 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 6619,
-   "forks": 1128,
-   "open_issues": 192,
+   "stars": 6623,
+   "forks": 1129,
+   "open_issues": 194,
    "topics": [
     "agent-framework",
     "ai-agents",
@@ -9403,9 +9403,9 @@
    "homepage": "https://www.nyk.dev/oss/awesome-hermes-agent",
    "language": "",
    "license": "",
-   "stars": 6085,
-   "forks": 451,
-   "open_issues": 310,
+   "stars": 6089,
+   "forks": 454,
+   "open_issues": 311,
    "topics": [
     "agent-skills",
     "ai-agents",
@@ -9454,7 +9454,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 164,
+   "stars_delta": 160,
    "delta_days": 30
   },
   {
@@ -9466,8 +9466,8 @@
    "homepage": "https://codeflow-five.vercel.app",
    "language": "HTML",
    "license": "MIT",
-   "stars": 5514,
-   "forks": 829,
+   "stars": 5517,
+   "forks": 830,
    "open_issues": 6,
    "topics": [
     "architecture",
@@ -9528,8 +9528,8 @@
    "homepage": "",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 5362,
-   "forks": 557,
+   "stars": 5380,
+   "forks": 559,
    "open_issues": 5,
    "topics": [],
    "created_at": "2026-10-25T14:41:34Z",
@@ -9573,8 +9573,8 @@
    "homepage": "https://agentcraft.dev/",
    "language": "Python",
    "license": "",
-   "stars": 5257,
-   "forks": 855,
+   "stars": 5264,
+   "forks": 865,
    "open_issues": 260,
    "topics": [
     "agent-harness",
@@ -9588,7 +9588,7 @@
     "mcp"
    ],
    "created_at": "2026-03-29T15:39:49Z",
-   "pushed_at": "2026-11-28T09:11:38Z",
+   "pushed_at": "2026-11-29T09:14:25Z",
    "starred_at": "2026-09-14T22:21:36Z",
    "archived": false,
    "fork": false,
@@ -9623,7 +9623,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 261,
+   "stars_delta": 259,
    "delta_days": 30
   },
   {
@@ -9635,7 +9635,7 @@
    "homepage": "https://www.designlang.app",
    "language": "HTML",
    "license": "MIT",
-   "stars": 5228,
+   "stars": 5233,
    "forks": 431,
    "open_issues": 20,
    "topics": [
@@ -9696,7 +9696,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 816,
+   "stars_delta": 812,
    "delta_days": 30
   },
   {
@@ -9708,8 +9708,8 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 4818,
-   "forks": 1034,
+   "stars": 4827,
+   "forks": 1036,
    "open_issues": 18,
    "topics": [],
    "created_at": "2026-04-22T12:56:33Z",
@@ -9752,7 +9752,7 @@
    "homepage": "",
    "language": "Python",
    "license": "",
-   "stars": 4573,
+   "stars": 4574,
    "forks": 494,
    "open_issues": 8,
    "topics": [],
@@ -9796,8 +9796,8 @@
    "homepage": "https://opusjake.ai/r/linkedin-agent",
    "language": "Python",
    "license": "MIT",
-   "stars": 4054,
-   "forks": 659,
+   "stars": 4082,
+   "forks": 660,
    "open_issues": 18,
    "topics": [
     "agent-skills",
@@ -9852,9 +9852,9 @@
    "homepage": "",
    "language": "Python",
    "license": "",
-   "stars": 3627,
+   "stars": 3635,
    "forks": 412,
-   "open_issues": 12,
+   "open_issues": 13,
    "topics": [],
    "created_at": "2026-06-05T00:51:06Z",
    "pushed_at": "2026-10-14T17:20:17Z",
@@ -9896,7 +9896,7 @@
    "license": "MIT",
    "stars": 3526,
    "forks": 429,
-   "open_issues": 23,
+   "open_issues": 24,
    "topics": [
     "api",
     "flights-api",
@@ -9949,7 +9949,7 @@
    "homepage": "",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 3277,
+   "stars": 3281,
    "forks": 252,
    "open_issues": 10,
    "topics": [
@@ -10000,7 +10000,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 218,
+   "stars_delta": 190,
    "delta_days": 30
   },
   {
@@ -10012,8 +10012,8 @@
    "homepage": "https://chromewebstore.google.com/detail/designmd-style-extractor/ogpdnchdjiibhobphelbbkemnnemkfma",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 3228,
-   "forks": 348,
+   "stars": 3229,
+   "forks": 347,
    "open_issues": 7,
    "topics": [
     "ai",
@@ -10080,7 +10080,7 @@
    "homepage": "https://vexa.ai",
    "language": "Python",
    "license": "Apache-2.0",
-   "stars": 3017,
+   "stars": 3024,
    "forks": 559,
    "open_issues": 821,
    "topics": [
@@ -10102,7 +10102,7 @@
     "zoom"
    ],
    "created_at": "2025-02-07T11:12:23Z",
-   "pushed_at": "2026-11-27T21:04:47Z",
+   "pushed_at": "2026-11-28T20:32:50Z",
    "starred_at": "2026-03-24T15:54:17Z",
    "archived": false,
    "fork": false,
@@ -10136,7 +10136,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 90,
+   "stars_delta": 92,
    "delta_days": 30
   },
   {
@@ -10148,9 +10148,9 @@
    "homepage": "https://zilliztech.github.io/memsearch/",
    "language": "Python",
    "license": "MIT",
-   "stars": 2960,
+   "stars": 2967,
    "forks": 298,
-   "open_issues": 253,
+   "open_issues": 254,
    "topics": [
     "agent",
     "agent-memory",
@@ -10208,7 +10208,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 156,
+   "stars_delta": 159,
    "delta_days": 30
   },
   {
@@ -10220,8 +10220,8 @@
    "homepage": "https://tonsofskills.com",
    "language": "Python",
    "license": "MIT",
-   "stars": 2953,
-   "forks": 440,
+   "stars": 2958,
+   "forks": 439,
    "open_issues": 19,
    "topics": [
     "agent-skills",
@@ -10242,7 +10242,7 @@
     "skills"
    ],
    "created_at": "2025-10-10T01:01:00Z",
-   "pushed_at": "2026-11-28T11:55:19Z",
+   "pushed_at": "2026-11-29T10:30:57Z",
    "starred_at": "2026-05-04T06:59:29Z",
    "archived": false,
    "fork": false,
@@ -10277,7 +10277,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 69,
+   "stars_delta": 73,
    "delta_days": 30
   },
   {
@@ -10289,9 +10289,9 @@
    "homepage": "https://paymenter.org",
    "language": "PHP",
    "license": "MIT",
-   "stars": 2869,
+   "stars": 2874,
    "forks": 571,
-   "open_issues": 113,
+   "open_issues": 114,
    "topics": [
     "ecommerce",
     "hosting",
@@ -10303,7 +10303,7 @@
     "website"
    ],
    "created_at": "2022-10-07T05:59:21Z",
-   "pushed_at": "2026-11-27T09:27:06Z",
+   "pushed_at": "2026-11-28T16:01:00Z",
    "starred_at": "2026-11-27T12:41:13Z",
    "archived": false,
    "fork": false,
@@ -10348,9 +10348,9 @@
    "homepage": "https://itsaplan.dev/",
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "stars": 2732,
-   "forks": 368,
-   "open_issues": 80,
+   "stars": 2750,
+   "forks": 370,
+   "open_issues": 81,
    "topics": [
     "agentic",
     "agile",
@@ -10374,7 +10374,7 @@
     "trello-alternative"
    ],
    "created_at": "2026-07-14T22:24:55Z",
-   "pushed_at": "2026-11-28T00:22:52Z",
+   "pushed_at": "2026-11-29T14:10:52Z",
    "starred_at": "2026-11-27T12:41:16Z",
    "archived": false,
    "fork": false,
@@ -10419,7 +10419,7 @@
    "homepage": "",
    "language": "TypeScript",
    "license": "",
-   "stars": 2642,
+   "stars": 2643,
    "forks": 533,
    "open_issues": 41,
    "topics": [],
@@ -10461,7 +10461,7 @@
    "homepage": "https://romainsimon.com/paperasse",
    "language": "JavaScript",
    "license": "MIT",
-   "stars": 2640,
+   "stars": 2639,
    "forks": 201,
    "open_issues": 12,
    "topics": [
@@ -10583,7 +10583,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 85,
+   "stars_delta": 80,
    "delta_days": 30
   },
   {
@@ -10595,8 +10595,8 @@
    "homepage": "https://foundry.helix-db.com",
    "language": "Go",
    "license": "Apache-2.0",
-   "stars": 2206,
-   "forks": 315,
+   "stars": 2211,
+   "forks": 319,
    "open_issues": 5,
    "topics": [
     "ai-agents",
@@ -10609,7 +10609,7 @@
     "ontology"
    ],
    "created_at": "2026-10-07T05:10:45Z",
-   "pushed_at": "2026-11-27T00:58:10Z",
+   "pushed_at": "2026-11-28T21:31:06Z",
    "starred_at": "2026-10-11T13:29:57Z",
    "archived": false,
    "fork": false,
@@ -10643,7 +10643,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 448,
+   "stars_delta": 366,
    "delta_days": 30
   },
   {
@@ -10655,9 +10655,9 @@
    "homepage": "https://mimik.westpoint.io",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 1954,
-   "forks": 229,
-   "open_issues": 5,
+   "stars": 1959,
+   "forks": 230,
+   "open_issues": 6,
    "topics": [
     "browser-extension",
     "chrome-extension",
@@ -10711,7 +10711,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 285,
+   "stars_delta": 281,
    "delta_days": 30
   },
   {
@@ -10723,7 +10723,7 @@
    "homepage": "https://portabase.io",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 1940,
+   "stars": 1945,
    "forks": 147,
    "open_issues": 44,
    "topics": [
@@ -10847,8 +10847,8 @@
    "homepage": "",
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "stars": 1709,
-   "forks": 206,
+   "stars": 1710,
+   "forks": 207,
    "open_issues": 47,
    "topics": [
     "bigset",
@@ -10885,7 +10885,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 1,
+   "stars_delta": 2,
    "delta_days": 30
   },
   {
@@ -10897,7 +10897,7 @@
    "homepage": "",
    "language": "Python",
    "license": "MIT",
-   "stars": 1706,
+   "stars": 1708,
    "forks": 411,
    "open_issues": 9,
    "topics": [],
@@ -10939,8 +10939,8 @@
    "homepage": "https://cerebralvalley.ai/e/claude-code-hackathon",
    "language": "TypeScript",
    "license": "MIT",
-   "stars": 1451,
-   "forks": 317,
+   "stars": 1455,
+   "forks": 320,
    "open_issues": 26,
    "topics": [
     "ai-agent",
@@ -10986,7 +10986,7 @@
    ],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 113,
+   "stars_delta": 116,
    "delta_days": 30
   },
   {
@@ -10998,7 +10998,7 @@
    "homepage": "https://helmor.ai",
    "language": "TypeScript",
    "license": "Apache-2.0",
-   "stars": 1328,
+   "stars": 1330,
    "forks": 119,
    "open_issues": 44,
    "topics": [
@@ -11049,7 +11049,7 @@
    ],
    "classified_by": "rules",
    "health": "maintained",
-   "stars_delta": 20,
+   "stars_delta": 22,
    "delta_days": 30
   },
   {
@@ -11062,8 +11062,8 @@
    "language": "",
    "license": "MIT",
    "stars": 1271,
-   "forks": 263,
-   "open_issues": 110,
+   "forks": 264,
+   "open_issues": 111,
    "topics": [
     "activepieces",
     "agents",
@@ -11120,7 +11120,7 @@
    ],
    "classified_by": "rules",
    "health": "maintained",
-   "stars_delta": 19,
+   "stars_delta": 17,
    "delta_days": 30
   },
   {
@@ -11130,11 +11130,11 @@
    "url": "https://github.com/fcakyon/claude-codex-settings",
    "description": "Battle-tested Claude Code, OpenAI Codex, Cursor configs, plugins, hooks and agents with Kimi, MiniMax and GLM API support.",
    "homepage": "https://claudesettings.com",
-   "language": "Python",
+   "language": "JavaScript",
    "license": "Apache-2.0",
-   "stars": 1221,
+   "stars": 1222,
    "forks": 116,
-   "open_issues": 4,
+   "open_issues": 5,
    "topics": [
     "ai-agents",
     "ai-tools",
@@ -11158,7 +11158,7 @@
     "pull-requests"
    ],
    "created_at": "2025-07-09T07:46:08Z",
-   "pushed_at": "2026-11-28T13:31:04Z",
+   "pushed_at": "2026-11-29T14:07:11Z",
    "starred_at": "2026-11-27T12:44:42Z",
    "archived": false,
    "fork": false,
@@ -11201,7 +11201,7 @@
    "homepage": "https://claw.mate.vip",
    "language": "Java",
    "license": "Apache-2.0",
-   "stars": 1217,
+   "stars": 1215,
    "forks": 367,
    "open_issues": 195,
    "topics": [
@@ -11272,7 +11272,7 @@
    "homepage": "https://chatcut.io",
    "language": "JavaScript",
    "license": "Apache-2.0",
-   "stars": 1099,
+   "stars": 1101,
    "forks": 90,
    "open_issues": 10,
    "topics": [
@@ -11452,8 +11452,8 @@
    "homepage": "https://threatdefence.com/article/artex-agentic-attack-framework-detection-hunting",
    "language": "Python",
    "license": "MIT",
-   "stars": 808,
-   "forks": 168,
+   "stars": 830,
+   "forks": 175,
    "open_issues": 3,
    "topics": [
     "agentic-ai",
@@ -11525,9 +11525,9 @@
    "homepage": "https://timon-ai.com",
    "language": "TypeScript",
    "license": "AGPL-3.0",
-   "stars": 803,
-   "forks": 98,
-   "open_issues": 71,
+   "stars": 818,
+   "forks": 101,
+   "open_issues": 81,
    "topics": [
     "ai-agents",
     "claude-code",
@@ -11545,7 +11545,7 @@
     "timon"
    ],
    "created_at": "2026-11-06T17:30:24Z",
-   "pushed_at": "2026-11-28T13:41:52Z",
+   "pushed_at": "2026-11-29T09:02:57Z",
    "starred_at": "2026-11-27T12:40:29Z",
    "archived": false,
    "fork": false,
@@ -11590,8 +11590,8 @@
    "homepage": "https://overmindlab.ai",
    "language": "Python",
    "license": "AGPL-3.0",
-   "stars": 793,
-   "forks": 78,
+   "stars": 800,
+   "forks": 79,
    "open_issues": 6,
    "topics": [
     "ai-agents",
@@ -11655,12 +11655,12 @@
    "homepage": "",
    "language": "C",
    "license": "",
-   "stars": 422,
+   "stars": 427,
    "forks": 52,
-   "open_issues": 42,
+   "open_issues": 46,
    "topics": [],
    "created_at": "2026-10-08T08:52:40Z",
-   "pushed_at": "2026-11-26T14:22:10Z",
+   "pushed_at": "2026-11-29T12:30:55Z",
    "starred_at": "2026-11-27T12:41:03Z",
    "archived": false,
    "fork": false,
@@ -11731,7 +11731,7 @@
    "key_topics": [],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 32,
+   "stars_delta": 27,
    "delta_days": 30
   },
   {
@@ -11856,8 +11856,8 @@
    "homepage": "https://vel.gg/bsz/",
    "language": "JavaScript",
    "license": "",
-   "stars": 132,
-   "forks": 56,
+   "stars": 134,
+   "forks": 57,
    "open_issues": 9,
    "topics": [
     "black-ops-1",
@@ -12093,7 +12093,7 @@
    "key_topics": [],
    "classified_by": "override",
    "health": "active",
-   "stars_delta": 7,
+   "stars_delta": 6,
    "delta_days": 30
   },
   {
@@ -12145,7 +12145,7 @@
    ],
    "classified_by": "rules",
    "health": "active",
-   "stars_delta": 0,
+   "stars_delta": -1,
    "delta_days": 30
   },
   {
@@ -12504,7 +12504,7 @@
    "license": "MIT",
    "stars": 1,
    "forks": 1,
-   "open_issues": 0,
+   "open_issues": 1,
    "topics": [
     "ai-agents",
     "ai-coding",
@@ -13118,7 +13118,7 @@
    "license": "Apache-2.0",
    "stars": 0,
    "forks": 0,
-   "open_issues": 10,
+   "open_issues": 11,
    "topics": [
     "ai-agents",
     "ai-governance",
@@ -13140,7 +13140,7 @@
     "typescript"
    ],
    "created_at": "2026-09-26T23:00:50Z",
-   "pushed_at": "2026-11-21T16:23:12Z",
+   "pushed_at": "2026-11-28T16:22:50Z",
    "starred_at": null,
    "archived": false,
    "fork": false,

@@ -39,6 +39,7 @@ exclude_starred = [
 "rohitg00/agentmemory" = "memory"
 "zilliztech/memsearch" = "memory"
 "louis030195/hyperconsciousness" = "memory"
+"Orkas-AI/Orkas" = "apps"
 # Document management and productivity, rather than model training or OCR tooling.
 "paperless-ngx/paperless-ngx" = "automation"
 # Radio management is outside the GenAI taxonomy; "web app" is not an AI signal.

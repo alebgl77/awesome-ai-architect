@@ -2,6 +2,12 @@
 
 Adoption decisions by [Alexandre Beguel](https://github.com/alebgl77), Agentic AI Architect & external CAIO. These reviews connect an AI-engineering use case with documented maturity, access boundaries and licensing. Evidence comes from upstream documentation and installation guidance; the tools were not installed or executed for these reviews. Classification and sourced stage metadata follow [catalog quality](catalog-quality.md).
 
+## Orkas — AI Apps & Chat Interfaces
+
+Accepted [suggestion #5](https://github.com/alebgl77/awesome-ai-architect/issues/5) on 2026-12-12. [Orkas](https://github.com/Orkas-AI/Orkas) gives a team one desktop workspace for project files, tasks and conversations across coding agents. Its [source is MIT-licensed](https://github.com/Orkas-AI/Orkas/blob/74747f878be195db0eb3cd276020f1ba7033d264/LICENSE).
+
+For an offline evaluation, use the source build with a local model endpoint and leave voice input off. The [project documentation](https://github.com/Orkas-AI/Orkas/blob/74747f878be195db0eb3cd276020f1ba7033d264/README.md) says voice input sends audio to Orkas for transcription. The packaged app requires sign-in. Enabling cloud sync or project sharing stores the selected data on Orkas servers.
+
 ## Hyperconsciousness — accepted for Agent Memory & Persistent Context
 
 **Decision: accepted, with an explicit alpha stage.** Updated on **2026-11-02** for [suggestion #1](https://github.com/alebgl77/awesome-ai-architect/issues/1). The [initial review of 2026-10-08](https://github.com/alebgl77/awesome-ai-architect/blob/b872ef22a3910dd4b3affa987cec7d25febfed25/docs/community-reviews.md) remains available with its release and CI evidence.

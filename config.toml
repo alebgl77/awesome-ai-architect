@@ -40,6 +40,7 @@ exclude_starred = [
 "zilliztech/memsearch" = "memory"
 "louis030195/hyperconsciousness" = "memory"
 "Orkas-AI/Orkas" = "apps"
+"ai-dashboad/ai-panel" = "inference"
 # Document management and productivity, rather than model training or OCR tooling.
 "paperless-ngx/paperless-ngx" = "automation"
 # Radio management is outside the GenAI taxonomy; "web app" is not an AI signal.
@@ -75,6 +76,11 @@ exclude_starred = [
 "Vexa-ai/vexa" = "multimodal"
 "llmsresearch/paperbanana" = "multimodal"
 "odysseus-dev/odysseus" = "apps"
+
+# Describe the gateway itself and select relevant topics from upstream.
+[listings."ai-dashboad/ai-panel"]
+description = "Self-hosted API gateway with per-customer quotas and prepaid usage. It can switch providers before the first streaming event and accounts for partial output after an interruption."
+topics = ["ai-gateway", "llm-gateway", "rate-limiting", "usage-tracking", "self-hosted"]
 
 # Project stage is curated from explicit upstream statements, never inferred
 # from popularity, recent activity or version numbers. Unlisted = unassessed.

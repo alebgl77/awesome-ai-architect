@@ -161,6 +161,13 @@ class ConfigValidationTest(unittest.TestCase):
         cfg = self.load("review_min_score = 0\nreview_min_margin = 0")
         self.assertEqual(cfg["scoring"], {"review_min_score": 0, "review_min_margin": 0})
 
+    def test_listing_requires_a_description_and_topic_list(self):
+        for fields in ('description = ""\ntopics = ["ai-gateway"]',
+                       'description = "Gateway"\ntopics = "gateway"',
+                       'description = "Gateway"\ntopics = [1]'):
+            with self.subTest(fields=fields), self.assertRaisesRegex(SystemExit, "listing"):
+                self.load(annotations=f'[listings."sample/gateway"]\n{fields}')
+
     def test_review_thresholds_require_non_negative_integers(self):
         for key in build.REVIEW_DEFAULTS:
             for value in (-1, 1.5, True, "3", [3]):
@@ -277,12 +284,28 @@ class ForkTest(unittest.TestCase):
         cfg = build.adapt_for_fork(self.fresh(), {"GITHUB_REPOSITORY": "x/y"})
         self.assertEqual(cfg["overrides"], {})
         self.assertEqual(cfg["maturity"], {})
+        self.assertEqual(cfg["listings"], {})
 
     def test_local_run_is_untouched(self):
         self.assertEqual(build.adapt_for_fork(self.fresh(), {})["list"]["user"], "alebgl77")
 
 
 class CollectTest(unittest.TestCase):
+    def test_gateway_listing_keeps_only_matching_upstream_topics(self):
+        panel = {"full_name": "AI-Dashboad/AI-Panel", "description": "Coding assistant integration",
+                 "topics": ["ai-gateway", "usage-tracking", "coding-agent"]}
+        other = {"full_name": "another/ai-panel", "description": "Other project", "topics": ["react"]}
+        rows = build.collect({"starred": [panel, other]}, CFG)
+        build.classify(rows, CFG)
+        gateway, untouched = rows
+        self.assertEqual(gateway["category"], "inference")
+        self.assertEqual(gateway["classified_by"], "override")
+        self.assertIn("Self-hosted API gateway", gateway["description"])
+        self.assertEqual(gateway["topics"], ["ai-gateway", "usage-tracking"])
+        self.assertEqual(untouched["description"], other["description"])
+        self.assertEqual(untouched["topics"], other["topics"])
+        self.assertEqual(build.collect({}, CFG), [])
+
     def setUp(self):
         self.repos = {r["full_name"]: r for r in build.collect(FIXTURE, CFG)}
 

@@ -2,6 +2,16 @@
 
 Adoption decisions by [Alexandre Beguel](https://github.com/alebgl77), Agentic AI Architect & external CAIO. These reviews connect an AI-engineering use case with documented maturity, access boundaries and licensing. Evidence comes from upstream documentation and installation guidance; the tools were not installed or executed for these reviews. Classification and sourced stage metadata follow [catalog quality](catalog-quality.md).
 
+## AI Panel — Inference, Serving & Model Routing
+
+Accepted [suggestion #9](https://github.com/alebgl77/awesome-ai-architect/issues/9) on 2026-12-21. [AI Panel](https://github.com/ai-dashboad/ai-panel) is a self-hosted API gateway with an [MIT license](https://github.com/ai-dashboad/ai-panel/blob/9542bad909bb3ffe5eab2221b3b0ddde77905a28/LICENSE). Its routing decisions matter when clients pay for streamed output.
+
+The upstream tests cover [failover before the first byte](https://github.com/ai-dashboad/ai-panel/blob/9542bad909bb3ffe5eab2221b3b0ddde77905a28/backend/app/dispatch/service/e2e_failover_test.go#L49) and [an interrupted stream](https://github.com/ai-dashboad/ai-panel/blob/9542bad909bb3ffe5eab2221b3b0ddde77905a28/backend/app/dispatch/service/e2e_failover_test.go#L185-L228). After partial output reaches the client, the latter checks that no second provider gets the request and a single charge records estimated usage. This review inspected the tests without running the gateway.
+
+## ReMynd — desktop app outside the catalog scope
+
+Declined [suggestion #8](https://github.com/alebgl77/awesome-ai-architect/issues/8) on 2026-12-21. The [upstream README](https://github.com/move37-com/remynd-mcp/blob/a53e5269e36e5170e470f1553de0d89edab0bc5e/README.md#L124) distinguishes the MIT-licensed launcher and configuration files from the proprietary desktop app that ships the MCP server. An open-source implementation of the server could be reviewed separately.
+
 ## Orkas — AI Apps & Chat Interfaces
 
 Accepted [suggestion #5](https://github.com/alebgl77/awesome-ai-architect/issues/5) on 2026-12-12. [Orkas](https://github.com/Orkas-AI/Orkas) gives a team one desktop workspace for project files, tasks and conversations across coding agents. Its [source is MIT-licensed](https://github.com/Orkas-AI/Orkas/blob/74747f878be195db0eb3cd276020f1ba7033d264/LICENSE).

@@ -50,6 +50,16 @@ def load_config(path: Path = ROOT / "config.toml") -> dict:
     for repo, cat in cfg.get("overrides", {}).items():
         if cat not in ids:
             raise SystemExit(f"config.toml: override {repo} -> unknown category '{cat}'")
+    listings = cfg.get("listings", {})
+    if not isinstance(listings, dict):
+        raise SystemExit("config.toml: listings must be a table")
+    for repo, listing in listings.items():
+        description = listing.get("description") if isinstance(listing, dict) else None
+        if not isinstance(description, str) or not description.strip():
+            raise SystemExit(f"config.toml: listing {repo} requires a description")
+        topics = listing.get("topics")
+        if not isinstance(topics, list) or not all(isinstance(t, str) and t.strip() for t in topics):
+            raise SystemExit(f"config.toml: listing {repo} requires a list of topics")
     for key, default in REVIEW_DEFAULTS.items():
         value = cfg["scoring"].get(key, default)
         if type(value) is not int or value < 0:
@@ -101,6 +111,7 @@ def adapt_for_fork(cfg: dict, env: dict | None = None) -> dict:
         exclude_starred=[],
     )
     cfg["overrides"] = {}
+    cfg["listings"] = {}
     cfg["maturity"] = {}
     return cfg
 
@@ -205,6 +216,13 @@ def collect(payload: dict, cfg: dict) -> list[dict]:
             repos[key]["starred_at"] = starred_at
             continue
         repos[key] = normalize(raw, starred_at, mine=key.split("/")[0] == user)
+
+    # A curated listing can narrow upstream topics, never add a project or a topic.
+    for name, listing in cfg.get("listings", {}).items():
+        repo = repos.get(name.lower())
+        if repo is not None:
+            repo["description"] = listing["description"].strip()
+            repo["topics"] = [t for t in repo["topics"] if t in listing["topics"]]
     return list(repos.values())
 
 

@@ -2,6 +2,12 @@
 
 Adoption decisions by [Alexandre Beguel](https://github.com/alebgl77), Agentic AI Architect & external CAIO. These reviews connect an AI-engineering use case with documented maturity, access boundaries and licensing. Evidence comes from upstream documentation and installation guidance; the tools were not installed or executed for these reviews. Classification and sourced stage metadata follow [catalog quality](catalog-quality.md).
 
+## Seele Video Skills — Vision, Voice & Generative Media
+
+Accepted [suggestion #11](https://github.com/alebgl77/awesome-ai-architect/issues/11) on 2026-12-22. The [MIT-licensed](https://github.com/SeeleAI/Seele-Video-Skills/blob/b81b96608a48455e61d17787b1c8c73193e65bc4/LICENSE) Greybox Previz workflow includes a [local recorder](https://github.com/SeeleAI/Seele-Video-Skills/blob/b81b96608a48455e61d17787b1c8c73193e65bc4/skills/greybox-cg-v2v/scripts/record_greybox.py#L3-L14) for reviewing camera moves and shot timing before rendering.
+
+The [final render script](https://github.com/SeeleAI/Seele-Video-Skills/blob/b81b96608a48455e61d17787b1c8c73193e65bc4/skills/greybox-cg-v2v/scripts/run_final_v2v.py#L301-L305) looks for `video_skill.py`, which is missing from the public repository. It also [checks the runtime session](https://github.com/SeeleAI/Seele-Video-Skills/blob/b81b96608a48455e61d17787b1c8c73193e65bc4/skills/greybox-cg-v2v/scripts/run_final_v2v.py#L136-L141). Plan on a Seele Workspace session for the documented final render, as [AleksChen from Seele AI advises](https://github.com/alebgl77/awesome-ai-architect/issues/11#issuecomment-7955424659).
+
 ## AI Panel — Inference, Serving & Model Routing
 
 Accepted [suggestion #9](https://github.com/alebgl77/awesome-ai-architect/issues/9) on 2026-12-21. [AI Panel](https://github.com/ai-dashboad/ai-panel) is a self-hosted API gateway with an [MIT license](https://github.com/ai-dashboad/ai-panel/blob/9542bad909bb3ffe5eab2221b3b0ddde77905a28/LICENSE). Its routing decisions matter when clients pay for streamed output.

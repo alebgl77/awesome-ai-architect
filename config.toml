@@ -82,6 +82,10 @@ exclude_starred = [
 description = "Self-hosted API gateway with per-customer quotas and prepaid usage. It can switch providers before the first streaming event and accounts for partial output after an interruption."
 topics = ["ai-gateway", "llm-gateway", "rate-limiting", "usage-tracking", "self-hosted"]
 
+[listings."SeeleAI/Seele-Video-Skills"]
+description = "Greybox Previz records 3D shot previews locally. The documented final render requires a Seele Workspace session."
+topics = ["previz", "film-production", "computer-graphics", "video-generation"]
+
 # Project stage is curated from explicit upstream statements, never inferred
 # from popularity, recent activity or version numbers. Unlisted = unassessed.
 [maturity."paperless-ngx/paperless-ngx"]

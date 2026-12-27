@@ -291,6 +291,18 @@ class ForkTest(unittest.TestCase):
 
 
 class CollectTest(unittest.TestCase):
+    def test_curated_projects_with_sparse_metadata(self):
+        expected = {
+            "alebgl77/AnswerLineage": "observability",
+            "alebgl77/claude-inc": "agents",
+            "alebgl77/verifyloop-study": "evals",
+        }
+        own = [{"full_name": name, "name": name.split("/")[1]} for name in expected]
+        rows = build.collect({"own": own}, CFG)
+        build.classify(rows, CFG)
+        self.assertEqual({r["full_name"]: r["category"] for r in rows}, expected)
+        self.assertFalse(any(r["classification"]["review_needed"] for r in rows))
+
     def test_gateway_listing_keeps_only_matching_upstream_topics(self):
         panel = {"full_name": "AI-Dashboad/AI-Panel", "description": "Coding assistant integration",
                  "topics": ["ai-gateway", "usage-tracking", "coding-agent"]}

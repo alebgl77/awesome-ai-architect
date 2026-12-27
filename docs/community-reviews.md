@@ -2,6 +2,10 @@
 
 Adoption decisions by [Alexandre Beguel](https://github.com/alebgl77), Agentic AI Architect & external CAIO. These reviews connect an AI-engineering use case with documented maturity, access boundaries and licensing. Evidence comes from upstream documentation and installation guidance; the tools were not installed or executed for these reviews. Classification and sourced stage metadata follow [catalog quality](catalog-quality.md).
 
+## Seele MCP — hosted service outside the catalog scope
+
+Declined [suggestion #13](https://github.com/alebgl77/awesome-ai-architect/issues/13) on 2026-12-27. The [upstream README](https://github.com/SeeleAI/seele-mcp/blob/1a8d64da053c3bb6911d51afc59393acb4291b4b/README.md#L112) puts the repository's source under Apache 2.0 and the hosted services under Seele's own terms. The [plugin configuration](https://github.com/SeeleAI/seele-mcp/blob/1a8d64da053c3bb6911d51afc59393acb4291b4b/.codex-plugin/mcp.json) and the [Python client](https://github.com/SeeleAI/seele-mcp/blob/1a8d64da053c3bb6911d51afc59393acb4291b4b/scripts/seele_client.py#L40) both point to those services. An open-source implementation of the server could be reviewed separately.
+
 ## Seele Video Skills — Vision, Voice & Generative Media
 
 Accepted [suggestion #11](https://github.com/alebgl77/awesome-ai-architect/issues/11) on 2026-12-22. The [MIT-licensed](https://github.com/SeeleAI/Seele-Video-Skills/blob/b81b96608a48455e61d17787b1c8c73193e65bc4/LICENSE) Greybox Previz workflow includes a [local recorder](https://github.com/SeeleAI/Seele-Video-Skills/blob/b81b96608a48455e61d17787b1c8c73193e65bc4/skills/greybox-cg-v2v/scripts/record_greybox.py#L3-L14) for reviewing camera moves and shot timing before rendering.
@@ -16,7 +20,7 @@ The upstream tests cover [failover before the first byte](https://github.com/ai-
 
 ## ReMynd — desktop app outside the catalog scope
 
-Declined [suggestion #8](https://github.com/alebgl77/awesome-ai-architect/issues/8) on 2026-12-21. The [upstream README](https://github.com/move37-com/remynd-mcp/blob/a53e5269e36e5170e470f1553de0d89edab0bc5e/README.md#L124) distinguishes the MIT-licensed launcher and configuration files from the proprietary desktop app that ships the MCP server. An open-source implementation of the server could be reviewed separately.
+Declined suggestion #8 on 2026-12-21. The [upstream README](https://github.com/move37-com/remynd-mcp/blob/a53e5269e36e5170e470f1553de0d89edab0bc5e/README.md#L124) distinguishes the MIT-licensed launcher and configuration files from the proprietary desktop app that ships the MCP server. An open-source implementation of the server could be reviewed separately.
 
 ## Orkas — AI Apps & Chat Interfaces
 
